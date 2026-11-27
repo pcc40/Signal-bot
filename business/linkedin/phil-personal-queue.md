@@ -32,19 +32,9 @@ Link goes in the **first comment**, added by the scheduled task at ~9:04 am UAE.
 - Follow invites: Eastbridge page 19 (all monthly credits, refill 1 Dec) to construction/architecture/property connections; DealDeed 112 (Premium Page, 300/month, auto-invite of engagers already on).
 - 16 Nov: D&B vs architect post at 3,986 impressions (from 338 on 15 Nov), the first breakout.
 
-## Analytics snapshot (12 Nov 2026, ~15:00 UK)
+## Analytics snapshot (12 Nov 2026), condensed 27 Nov
 
-| Posted | Topic | Link | Impressions |
-|---|---|---|---|
-| 5 Nov | Island E worked example | in body | 141 |
-| 6 Nov | What a builder knows | in body (card) | 100 |
-| 9 Nov | Calculator launch | in body (card) | 89 |
-| 9 Nov | Quay House (same day) | in body | 72 |
-| 10 Nov | PM fees: "What do you charge?" | in body (card) | 194 |
-| 11 Nov | Design & build vs separate architect | first comment | 270 (147 reached, 71% out of network; top: construction, senior, London) |
-| 12 Nov | Snagging checklist | first comment | 22 after 6h |
-
-Takeaways: decision/question hooks win; first-comment links beat link cards; don't double-post; audience still UK-heavy, so UAE-morning timing is a test — compare after two weeks.
+Link-in-body posts 5–10 Nov reached 72–194 impressions; first first-comment post (11 Nov D&B) 270; snagging checklist 22 at 6h. Decision hooks win, don't double-post.
 
 ## Analytics snapshot (14 Nov 2026, ~17:00 UAE)
 
@@ -222,6 +212,46 @@ Changed tonight (file only; LinkedIn NOT edited, no browser):
 - 28 Nov, 30 Nov, 1 Dec and 2 Dec checked against the rules: no change (concrete local first line, short bullets, two-way professional question, local hashtag). All four pages returned 200.
 - Rules unchanged. The checklist rule was already added on 26 Nov; the evidence now covers two posts (12 and 26 Nov).
 
+## Nightly review 27 Nov 2026 (~22:00 UAE, automated; NO live LinkedIn data)
+
+Claude in Chrome was not reachable from this cloud run (no claude-in-chrome or enable tool after 4 tries, 21:48–21:56 UAE), so nothing was read or edited in LinkedIn tonight. 27 Nov figures are the ones Phil's live session recorded at ~18:00 UAE (~9h); the rest are the latest in this file. "Eastbridge page" = the page's own posts from Windsor (linkedin_organic, account 146962089, last 14 days, pulled ~21:50 UAE); Windsor does not report the page's reposts of Phil's posts.
+
+| Posted | Topic | Impr. | Reached | Out-of-network | React. | Comments | Link comment | Eastbridge page |
+|---|---|---|---|---|---|---|---|---|
+| 27 Nov | DM over-design warning | **33,576** (~9h) | 23,751 | 99% | 32 | 7 (6 real) | ~6 min | – (repost only) |
+| 26 Nov | Villa owner checklist (account restricted) | 18 (~12h) | 9 | 26% | 0 | 0 real | ~5h | 4 (own checklist post) |
+| 25 Nov | Contracts: variations and delays | 176 | 99 | 51% | 1 | 1 | ~7 min | – |
+| 24 Nov | Which authority approves your villa | 1,399 | 790+ | 91% | 3 | 5 | ~55 min | 40 (own post) |
+| 23 Nov | Owner's rep vs PM vs consultant | 125 | 80 | 60% | 0 | 1 | ~75 min | – |
+| 22 Nov | Three bids: take the lowest? | 203 | 108 | 50% | 1 | 4 | ~8 min | – |
+| 21 Nov | Kitchen & bathroom costs | 362 | 216 | 67% | 2 | 4 | ~60 min | – |
+| 20 Nov | Defects liability period | 103 | 40 | 36% | 0 | 1 | ~10 min | 43 (op-ed post) |
+| 19 Nov | Calculator embed (boosted, excluded) | 9,628 | – | – | 49 | 3 | ~7 min | 21 |
+| 18 Nov | Building from the UK | 134 | 66 | 42% | 1 | 1 | ~8 min | 18 |
+| 17 Nov | Renovate or rebuild | 187 | 83 | 40% | 1 | 1 | ~3 min | 18 |
+| 16 Nov | Renovation mistakes | 136 | 57 | 31% | 1 | 1 | ~47 min | – |
+| 15 Nov | Plot checks | 472 | 220 | 55% | 0 | 5 | – | – |
+| 14 Nov | How long to build | 224 | 53 | 21% | 0 | 1 | – | – |
+
+Organic average 13–26 Nov (13 posts, boosted excluded): ~308 impressions; median ~187. The DM post is ~100x the average and 24x the previous organic best (24 Nov, 1,399). Phil confirmed it was not boosted.
+
+Takeaways:
+1. Two posts now support the 27 Nov opening rule: a named local authority plus a "you may be paying for something / be wrong" line (24 Nov 1,399 at 91% out of network; 27 Nov 33,576 at 99%). The DM post added a regulator action with a date and a money angle, and went far wider. Concrete first lines without an authority (25 Nov contracts 176) do not lift on their own.
+2. Technical either/or questions aimed at named professions draw real comments: 27 Nov got six real commenters (engineers, development, HSE) and 24 Nov two professionals. Owner-only closers (23 Nov) drew none.
+3. Link-timing test: the best post ever had its link in at ~6 min, so the "late link helps" signal (late ~425 vs early ~161 avg) is now weak; topic dominates. Keep alternating for one more week: 28 Nov ~60 min, 29 Nov ~5 min.
+4. Phil replied to all six real comments the same evening (rule from 27 Nov). Possible enquiry to watch: Joe R. (SVP Development, Dubai) commented twice, the second time with a practical question (soil test, basement vs open parking); Phil has invited him to connect.
+5. Eastbridge page: its own posts reached 4–43 impressions in 14 days; all real reach comes from Phil's profile, consistent with the no-direct-page-posts rule.
+6. To test on 28 Nov: Phil's image post (Owers House, UK proof) opens with a cost warning, not an authority. Watch whether it reaches owners (Dubai share, profile views, link visits) without the authority hook.
+
+Changed tonight (file only; LinkedIn NOT edited, no browser):
+- 28 Nov (tomorrow): left as Phil wrote and scheduled it this evening (his image post, already in LinkedIn).
+- 29 Nov: left alone; Phil decides after seeing 28 Nov (his instruction, 27 Nov ~19:45 UAE).
+- 30 Nov rewritten to the 27 Nov pattern: old first line "Planning a new façade for your Dubai villa? Check whether you're allowed to change it at all." → new "Emaar's guidance for Arabian Ranches says external changes that alter a villa's look are not permitted." Second line: a finished design that ignores the guidelines comes back, and the redesign costs time and fees. Short "before anyone draws" bullets, technical either/or ("new openings or new cladding?"), #Emaar as lead tag; Emirates Living dropped from this post so it doesn't repeat 1 Dec. 144 words; every claim checked against the page (200).
+- 2 Dec rewritten to the same pattern: old first line "Renovating a villa in Abu Dhabi? Don't assume Dubai's rules apply." → new "Since August 2025, contractors in Abu Dhabi can get approval directly for minor villa works." Second line: that makes the owner's own checks more important. Builder's-side scope bullets from the page, either/or for contractors and consultants, #TAMM added as the local tag. 149 words; page 200, facts checked.
+- 1 Dec and 3 Dec checked: question openers but each names a local authority/developer and an AED or approvals point; left unchanged to keep Phil's hand edits to a minimum. Candidates for the same rewrite in the next run with Chrome.
+- **LinkedIn still holds the old 30 Nov and 2 Dec texts.** Edit them before 30 Nov / 2 Dec 5:00 AM UK, or the old texts post (they are not bad, just the older pattern).
+- Rules unchanged tonight (the 27 Nov rules already cover the evidence).
+
 ## Schedule
 
 > Tracking (14 Nov): queued links now carry `?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily`. Post the link exactly as written. The LinkedIn app often strips the referrer, so without this Google Analytics files these visits under "direct" and we cannot see what LinkedIn brings. Use the same tag on any new link added to this queue.
@@ -245,9 +275,9 @@ Changed tonight (file only; LinkedIn NOT edited, no browser):
 | 27 Nov | Fri | Dubai Municipality over-design warning | Full guide: https://eastbridgestrategicpartners.com/insights/dubai-municipality-villa-over-design-warning/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Posted (live 9:00 UAE; link comment in ~9:06 UAE, but a second, bare-link comment from elsewhere landed ~1 min earlier: DUPLICATE, flagged to Phil to delete one; reposted on Eastbridge page ~9:07 UAE, toast seen; 23 impr. at ~6m; https://www.linkedin.com/feed/update/urn:li:activity:7531944902230753280/) |
 | 28 Nov | Sat | Owers House: the cantilever (UK build proof, image post, client-facing) | The project: https://eastbridgestrategicpartners.com/work/owers-house/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (NEW 27 Nov evening at Phil's request; image owers-house-01, photo James Morris, alt text set; scheduled 5:00 AM UK, "Post scheduled" seen). Comment text is "The project: <link>" |
 | 29 Nov | Sun | Refresh, refit or full renovation | Full guide: https://eastbridgestrategicpartners.com/insights/refresh-refit-or-full-villa-renovation/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (scheduled in LinkedIn 22 Nov, 5:00 AM UK). Text REWRITTEN in this file 26 Nov nightly review; LinkedIn NOT edited (no browser): edit before 29 Nov 5:00 AM UK |
-| 30 Nov | Mon | Changing a villa's exterior | Full guide: https://eastbridgestrategicpartners.com/insights/villa-exterior-changes-dubai/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (scheduled in LinkedIn 23 Nov, 5:00 AM UK) |
+| 30 Nov | Mon | Changing a villa's exterior | Full guide: https://eastbridgestrategicpartners.com/insights/villa-exterior-changes-dubai/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (scheduled in LinkedIn 23 Nov, 5:00 AM UK). Text REWRITTEN in this file 27 Nov nightly review; LinkedIn NOT edited 27 Nov (no browser): edit before 30 Nov 5:00 AM UK, or the old text posts |
 | 1 Dec | Tue | Springs, Meadows and Lakes renovation | Full guide: https://eastbridgestrategicpartners.com/insights/springs-meadows-lakes-villa-renovation/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (scheduled in LinkedIn 24 Nov, 5:00 AM UK) |
-| 2 Dec | Wed | Renovating a villa in Abu Dhabi | Full guide: https://eastbridgestrategicpartners.com/insights/villa-renovation-abu-dhabi/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (scheduled in LinkedIn 25 Nov, 5:00 AM UK) |
+| 2 Dec | Wed | Renovating a villa in Abu Dhabi | Full guide: https://eastbridgestrategicpartners.com/insights/villa-renovation-abu-dhabi/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (scheduled in LinkedIn 25 Nov, 5:00 AM UK). Text REWRITTEN in this file 27 Nov nightly review; LinkedIn NOT edited 27 Nov (no browser): edit before 2 Dec 5:00 AM UK, or the old text posts |
 | 3 Dec | Thu | Extending your villa: the developer's charge | Full guide: https://eastbridgestrategicpartners.com/insights/villa-extension-dubai/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (approved by Phil 25 Nov; scheduled in LinkedIn 25 Nov, 5:00 AM UK, "Post scheduled" seen) |
 | 4 Dec | Fri | What your drawings don't say (quote review) | Full guide: https://eastbridgestrategicpartners.com/insights/contractor-quote-review-villa-dubai/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (approved by Phil 25 Nov; scheduled in LinkedIn 25 Nov, 5:00 AM UK, "Post scheduled" seen) |
 | 5 Dec | Sat | Survey before Form F (older villa) | Full guide: https://eastbridgestrategicpartners.com/insights/survey-older-villa-before-buying-dubai/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (approved by Phil 25 Nov; scheduled in LinkedIn 25 Nov, 5:00 AM UK, "Post scheduled" seen) |
@@ -641,23 +671,27 @@ How to decide: link in the first comment 👇
 
 (Old LinkedIn text, 22 Nov, first line: "Does your villa need a refresh, a refit or a full renovation? The house usually decides, not the brief." Closing question "Which did you start as, and which did you end up doing?". Same link and label.)
 
-### 30 Nov — changing a villa's exterior
-Planning a new façade for your Dubai villa? Check whether you're allowed to change it at all.
+### 30 Nov — changing a villa's exterior (REWRITTEN 27 Nov nightly review to the 27 Nov DM pattern; LinkedIn NOT edited, still holds the 23 Nov text)
+Emaar's guidance for Arabian Ranches says external changes that alter a villa's look are not permitted. A finished design that ignores the guidelines usually comes back, and the redesign costs time and fees.
 
-The outside is what master developers control most tightly:
+Nakheel allows changes that don't affect the external façade and structure. Repainting no longer needs a Dubai Municipality maintenance permit, but community colour rules still apply.
 
-• Emaar's Arabian Ranches guidance: external changes that alter the villa's look are not permitted
-• Emirates Living: changes to the exterior are not permitted
-• Nakheel: changes are possible if they don't affect the façade and structure
-• Repainting no longer needs a Dubai Municipality maintenance permit, but community colour rules still apply
+For 21 years I was the builder. Exterior approvals are won or lost before the drawings are finished. Before anyone draws:
 
-From the builder's side: exterior approvals are won or lost before the drawings are finished. And a sample panel on the real wall settles more arguments than any rendering.
+• Ask the community, in writing
+• Repair before you change
+• Test the design against the guidelines
+• A sample panel on the real wall
 
-Architects and owners: which is harder to get approved, a new façade or a garden structure?
+Once the scaffold is up, a repair can quietly become a change. That needs its own approval.
+
+Architects and contractors: which is harder to get through a community, new openings or new cladding?
 
 What each developer allows: link in the first comment 👇
 
-#DubaiVillas #VillaRenovation #DubaiRealEstate #Emaar #Nakheel
+#Emaar #Nakheel #DubaiVillas #VillaRenovation #DubaiRealEstate
+
+(Old LinkedIn text, 23 Nov, first line: "Planning a new façade for your Dubai villa? Check whether you're allowed to change it at all." Closing question "Architects and owners: which is harder to get approved, a new façade or a garden structure?". Same link and label.)
 
 ### 1 Dec — Springs, Meadows and Lakes
 Renovating in The Springs, The Meadows or The Lakes? One rulebook covers all three.
@@ -679,24 +713,27 @@ The full guide: link in the first comment 👇
 
 #DubaiVillas #TheSprings #TheMeadows #VillaRenovation #Emaar
 
-### 2 Dec — renovating in Abu Dhabi (as scheduled 25 Nov)
-Renovating a villa in Abu Dhabi? Don't assume Dubai's rules apply.
+### 2 Dec — renovating in Abu Dhabi (REWRITTEN 27 Nov nightly review to the 27 Nov DM pattern; LinkedIn NOT edited, still holds the 25 Nov text)
+Since August 2025, contractors in Abu Dhabi can get approval directly for minor villa works. That makes the owner's own checks more important, not less.
 
-Abu Dhabi's Department of Municipalities and Transport sets the rules, and permits run through TAMM. Since August 2025, contractors can get approval directly for defined minor works:
+The Department of Municipalities and Transport listed non-structural changes, interior finishes, pools, shade structures, fences and extensions of up to 25 square metres. Structural work and larger extensions still need a full permit through a registered consultant, and the community's consent normally comes first.
 
-• Non-structural changes and interior finishes
-• Pools, canopies, shade structures and fences
-• Extensions of up to 25 square metres
+For 21 years I was the contractor. Jobs rarely went wrong on the building. They went wrong on scope:
 
-Structural work and larger extensions still need a full permit through a registered consultant, and in a master community the developer's consent comes first.
+• A permit that didn't match the brief
+• A refit that moved a wall
+• One design approved, another built
+• Unapproved work, found at sale
 
-From the builder's side: when the contractor holds the paperwork, someone on the owner's side should check the approved scope matches what you're paying for.
+Check the approved scope against the contract before work starts, and keep copies of every approval.
 
-Worked on villas in both emirates? Which approvals route was quicker?
+Contractors and consultants: where does scope drift more, the community approval or the permit?
 
 The full guide: link in the first comment 👇
 
-#AbuDhabi #VillaRenovation #AbuDhabiRealEstate #Saadiyat #ProjectManagement
+#AbuDhabi #TAMM #VillaRenovation #AbuDhabiRealEstate #Saadiyat
+
+(Old LinkedIn text, 25 Nov, first line: "Renovating a villa in Abu Dhabi? Don't assume Dubai's rules apply." Closing question "Worked on villas in both emirates? Which approvals route was quicker?". Same link and label.)
 
 ### 3 Dec — Extending your villa: the developer's charge (drafted and approved 25 Nov)
 Extending your villa in Dubai? The developer may charge you before the contractor does.
