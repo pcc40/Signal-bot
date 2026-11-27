@@ -18,6 +18,8 @@ Link goes in the **first comment**, added by the scheduled task at ~9:04 am UAE.
 - (24 Nov) Closing question: a two-way choice or a one-line experience question that architects, contractors, agents AND owners can answer. Not owner-only.
 - (24 Nov) Bullets short (2–8 words where possible); body 110–160 words. Include one local hashtag (e.g. #DubaiMunicipality, #Emaar, #Nakheel) in the five.
 - (24 Nov) Keep post-handover and checklist topics rare (max one a week).
+- (27 Nov, from the DM over-design post: 33,576 impr., 99% out of network, 29 followers, NOT boosted) Strongest pattern so far. Open with a flat statement of a local authority, law or regulator action, NOT a question ("Dubai Municipality has warned…", "Partitioning a living room… can need a permit"). Second line: the owner was losing money or is wrong. Then the source in one sentence (who said it, when). Then "For 21 years I was the builder" + 4 short "why it happens / before you commit" bullets. Close with a technical either/or aimed at named professions ("Engineers, QSs and contractors: … the foundations or the frame?"). Lead hashtag = the authority (#DubaiMunicipality).
+- (27 Nov) Phil replies to every real comment the same day, ideally within the first few hours: thank them by name, add one builder's-side point, end with a short question back. Measured tone; never pile on when a commenter accuses a profession.
 - **No direct Eastbridge page posts (Phil, 26 Nov):** the Eastbridge Strategic Partners page carries ONLY instant reposts of Phil's personal posts. No session, scheduled task, connector (Windsor linkedin_organic create_post, Typefully, n8n) or LinkedIn page scheduler may write, schedule or publish a post as the page. If you find one queued in the page's "View all scheduled posts", leave it and tell Phil.
 - **Company page repost (Phil, 16 Nov):** every personal post is also reposted on the Eastbridge Strategic Partners page the same morning. After the link comment is in: on today's post, click "Switch to different account" (the avatar ▾ under the post) → select Eastbridge Strategic Partners → Save → Repost → "Repost instantly"; check the "Repost successful" toast. Never pick DealDeed. Never "Repost with thoughts". Report it in the push.
 
@@ -241,7 +243,7 @@ Changed tonight (file only; LinkedIn NOT edited, no browser):
 | 25 Nov | Wed | Contracts: variations and delays | Full guide: https://eastbridgestrategicpartners.com/insights/villa-construction-contracts-uae/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Posted (link comment in ~9:07 UAE; reposted on Eastbridge page ~9:08 UAE, toast seen; 6 impr. at ~7m; https://www.linkedin.com/feed/update/urn:li:activity:7531220138071879680/) |
 | 26 Nov | Thu | Villa owner checklist | Free download: https://eastbridgestrategicpartners.com/guides/villa-owner-checklist/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Scheduled for 9:00 UAE (not verified). Daily task ~9:05 UAE could NOT add the link comment or the Eastbridge repost: Browser 1 was signed out of LinkedIn and stopped at a reCAPTCHA security check; Browser 2 is signed in to a different, empty "Philip Chapman" account (philip-chapman-9a9258449, 0 followers). Phil to sign in and add both by hand. Link comment added by Phil ~5h. Eastbridge repost done 27 Nov ~9:10 UAE (catch-up, toast seen; https://www.linkedin.com/feed/update/urn:li:activity:7531582526260256769/) |
 | 27 Nov | Fri | Dubai Municipality over-design warning | Full guide: https://eastbridgestrategicpartners.com/insights/dubai-municipality-villa-over-design-warning/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Posted (live 9:00 UAE; link comment in ~9:06 UAE, but a second, bare-link comment from elsewhere landed ~1 min earlier: DUPLICATE, flagged to Phil to delete one; reposted on Eastbridge page ~9:07 UAE, toast seen; 23 impr. at ~6m; https://www.linkedin.com/feed/update/urn:li:activity:7531944902230753280/) |
-| 28 Nov | Sat | Changing a villa's layout: approvals | Full guide: https://eastbridgestrategicpartners.com/insights/changing-villa-layout-dubai-approvals/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (scheduled in LinkedIn 21 Nov, 5:00 AM UK) |
+| 28 Nov | Sat | Changing a villa's layout: approvals | Full guide: https://eastbridgestrategicpartners.com/insights/changing-villa-layout-dubai-approvals/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (scheduled 21 Nov; text REWRITTEN and LinkedIn edited 27 Nov evening, 5:00 AM UK) |
 | 29 Nov | Sun | Refresh, refit or full renovation | Full guide: https://eastbridgestrategicpartners.com/insights/refresh-refit-or-full-villa-renovation/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (scheduled in LinkedIn 22 Nov, 5:00 AM UK). Text REWRITTEN in this file 26 Nov nightly review; LinkedIn NOT edited (no browser): edit before 29 Nov 5:00 AM UK |
 | 30 Nov | Mon | Changing a villa's exterior | Full guide: https://eastbridgestrategicpartners.com/insights/villa-exterior-changes-dubai/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (scheduled in LinkedIn 23 Nov, 5:00 AM UK) |
 | 1 Dec | Tue | Springs, Meadows and Lakes renovation | Full guide: https://eastbridgestrategicpartners.com/insights/springs-meadows-lakes-villa-renovation/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (scheduled in LinkedIn 24 Nov, 5:00 AM UK) |
@@ -282,6 +284,8 @@ Queue check 26 Nov (~9:05 UAE): NOT DONE. LinkedIn unreachable as Phil: Browser 
 Queue check 27 Nov (~9:05 UAE, on time; Browser 2 fddc85a8… now signed in as the right Philip Chapman, 525 followers): today's post live at 9:00; no comments at ~5 min, then two link comments appeared within a minute: a bare link (not from this task) and this task's "Full guide: …". Duplicate flagged to Phil (not deleted). Reposted today's post on the Eastbridge page (toast seen) and caught up 26 Nov (missing; 24 and 25 Nov already on the page). Actor switched back to Philip Chapman after each. Scheduled tab: 17 posts, one a day 28 Nov to 14 Dec, all 5:00 AM UK; nothing added or changed. **29 Nov text in LinkedIn is still the OLD 22 Nov version** ("Does your villa need a refresh, a refit or a full renovation?…"); not edited by the daily task (outside its steps): edit before 29 Nov 5:00 AM UK or the old text posts. Impressions ~9:06 UAE: 27 Nov 23 (~6m), 26 Nov 33.
 
 27 Nov (~18:00 UAE, Phil live) RESULTS, DM over-design post at ~9h: **33,576 impressions, 23,751 members reached, 99% out of network**, 32 reactions, 7 comments, 3 reposts, 7 saves, 1 send; 79 profile viewers and **29 followers gained** from the post; 3 link visits (Premium button). Top: Senior 34%, Construction 25%, 10,001+ employees 15%, Dubai 6%, Project Manager 5%. No "boosted" label on the post (Boost button still offered), so read as organic. Previous organic best: 24 Nov authority post 1,399. Real comments: David Thurin (temporary works, same reuse habit), Sinan Api (MD, Visionarx: engineers' "safe side" over-design, welcomes DM intervention), Richard Joel K (HSE: copy-pasted RAMS); none answered yet at ~9h. Only one link comment now shows ("Full guide", pinned, 282 impressions); the bare-link duplicate is gone. Same pattern as 24 Nov, much stronger: named local authority + regulator action + money the owner was losing + builder's-side "why it happens" + a technical either/or question aimed at engineers/QSs/contractors.
+
+27 Nov (~18:30 UAE, Phil live): Phil confirmed the DM post was NOT boosted. Replied as Philip Chapman to all six real comments (David Thurin, Sinan Api, Uzair Qasim, Joe R., Richard Joel K, Mohamed AboKefo), each thanked by name with a short question back; Joe R. ("rip off the clients") answered in a measured way (caution, reuse and fee structures rather than intent). 28 Nov post rewritten to the 27 Nov pattern and edited in LinkedIn (see post texts). 29 Nov still holds the old text in LinkedIn.
 
 26 Nov evening (~21:20 UAE, Phil live): checklist post at 12h has 18 impressions, 9 reached, 74% in network, 1 repost, 0 reactions, 0 comments apart from the link. This is the weakest result so far (25 Nov contracts post: 176 impressions, 99 reached, 51% out of network). Phil added the link comment by hand at ~5h. The Eastbridge page did not repost it: the page ran its own checklist post (link in the body) 5h ago instead. The page also ran a "fly around the world" sourcing post 1 day ago, which is on the Do-not-use list. Likely causes: a checklist/download topic (these always stay in network), a generic first line, the late link, and possibly the account itself was held back (security check this morning after 64 connection requests in 2 days; unproven). The pattern rewrite did NOT rescue the checklist, so: no more checklist or download posts unless Phil asks for one.
 
@@ -560,25 +564,25 @@ The full explainer: link in the first comment 👇
 
 #DubaiMunicipality #DubaiBuildingCode #DubaiVillas #VillaConstruction #DubaiRealEstate
 
-### 28 Nov — changing a villa's layout
-Want to knock through a wall in your Dubai villa? Ask who has to approve it first.
+### 28 Nov — changing a villa's layout (REWRITTEN 27 Nov evening at Phil's request, to the 27 Nov winning pattern; LinkedIn edited 27 Nov, "Post schedule updated" seen, 5:00 AM UK)
+Partitioning a living room in a Dubai villa can need a permit. Most owners assume internal work is exempt.
 
-Even partitioning a living room can need a permit under Dubai's Local Order No. 3 of 1999, and in a master community the developer's consent comes first.
+A Dubai lawyer writing in Khaleej Times advised that even adding a room with a partition needs a permit under Local Order No. 3 of 1999. In a master community the developer's consent comes first: Nakheel and Emaar both require it.
 
-On the builder's side, I've seen "just a partition" turn out to carry a beam, or hide a drainage stack or the main AC duct. Before anything comes down:
+For 21 years I was the builder. I've seen "just a partition" carry a beam, or hide a drainage stack or the main AC duct. Before anything comes down:
 
-• Get the approved drawings and compare them with the house
-• Ask a registered structural engineer, in writing
-• Open up a small inspection opening before the design relies on it
-• Check what services move with the wall
+• Approved drawings vs the house
+• A structural engineer, in writing
+• A small inspection opening first
+• Services that move with the wall
 
-Unapproved changes tend to surface at resale.
+Unapproved changes don't disappear. They surface at your next permit or at resale, and putting them right usually costs more than doing it properly.
 
-Architects and engineers: behind a "simple" partition, what do you find more often, a beam or services?
+Architects and engineers: behind a "simple" partition, what turns up more often, a beam or services?
 
 Who approves what: link in the first comment 👇
 
-#DubaiVillas #VillaRenovation #DubaiRealEstate #Nakheel #Emaar
+#DubaiMunicipality #Nakheel #Emaar #VillaRenovation #DubaiVillas
 
 ### 29 Nov — refresh, refit or full renovation (REWRITTEN 26 Nov nightly review; LinkedIn NOT edited, still holds the 22 Nov text)
 AED 120 per sq ft, or AED 450 and up? Published Dubai renovation rates cover both. On a villa, your finishes rarely decide which one you pay. The house does.
