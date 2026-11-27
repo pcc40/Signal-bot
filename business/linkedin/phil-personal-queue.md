@@ -243,7 +243,7 @@ Changed tonight (file only; LinkedIn NOT edited, no browser):
 | 25 Nov | Wed | Contracts: variations and delays | Full guide: https://eastbridgestrategicpartners.com/insights/villa-construction-contracts-uae/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Posted (link comment in ~9:07 UAE; reposted on Eastbridge page ~9:08 UAE, toast seen; 6 impr. at ~7m; https://www.linkedin.com/feed/update/urn:li:activity:7531220138071879680/) |
 | 26 Nov | Thu | Villa owner checklist | Free download: https://eastbridgestrategicpartners.com/guides/villa-owner-checklist/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Scheduled for 9:00 UAE (not verified). Daily task ~9:05 UAE could NOT add the link comment or the Eastbridge repost: Browser 1 was signed out of LinkedIn and stopped at a reCAPTCHA security check; Browser 2 is signed in to a different, empty "Philip Chapman" account (philip-chapman-9a9258449, 0 followers). Phil to sign in and add both by hand. Link comment added by Phil ~5h. Eastbridge repost done 27 Nov ~9:10 UAE (catch-up, toast seen; https://www.linkedin.com/feed/update/urn:li:activity:7531582526260256769/) |
 | 27 Nov | Fri | Dubai Municipality over-design warning | Full guide: https://eastbridgestrategicpartners.com/insights/dubai-municipality-villa-over-design-warning/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Posted (live 9:00 UAE; link comment in ~9:06 UAE, but a second, bare-link comment from elsewhere landed ~1 min earlier: DUPLICATE, flagged to Phil to delete one; reposted on Eastbridge page ~9:07 UAE, toast seen; 23 impr. at ~6m; https://www.linkedin.com/feed/update/urn:li:activity:7531944902230753280/) |
-| 28 Nov | Sat | Changing a villa's layout: approvals | Full guide: https://eastbridgestrategicpartners.com/insights/changing-villa-layout-dubai-approvals/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (scheduled 21 Nov; text REWRITTEN and LinkedIn edited 27 Nov evening, 5:00 AM UK) |
+| 28 Nov | Sat | Owers House: the cantilever (UK build proof, image post, client-facing) | The project: https://eastbridgestrategicpartners.com/work/owers-house/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (NEW 27 Nov evening at Phil's request; image owers-house-01, photo James Morris, alt text set; scheduled 5:00 AM UK, "Post scheduled" seen). Comment text is "The project: <link>" |
 | 29 Nov | Sun | Refresh, refit or full renovation | Full guide: https://eastbridgestrategicpartners.com/insights/refresh-refit-or-full-villa-renovation/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (scheduled in LinkedIn 22 Nov, 5:00 AM UK). Text REWRITTEN in this file 26 Nov nightly review; LinkedIn NOT edited (no browser): edit before 29 Nov 5:00 AM UK |
 | 30 Nov | Mon | Changing a villa's exterior | Full guide: https://eastbridgestrategicpartners.com/insights/villa-exterior-changes-dubai/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (scheduled in LinkedIn 23 Nov, 5:00 AM UK) |
 | 1 Dec | Tue | Springs, Meadows and Lakes renovation | Full guide: https://eastbridgestrategicpartners.com/insights/springs-meadows-lakes-villa-renovation/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (scheduled in LinkedIn 24 Nov, 5:00 AM UK) |
@@ -260,6 +260,7 @@ Changed tonight (file only; LinkedIn NOT edited, no browser):
 | 12 Dec | Sat | Al Barari: the garden is the house | Full guide: https://eastbridgestrategicpartners.com/areas/al-barari/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (approved by Phil 25 Nov; scheduled in LinkedIn 25 Nov, 5:00 AM UK, "Post scheduled" seen) |
 | 13 Dec | Sun | Who on your team is paid only by you? | Full guide: https://eastbridgestrategicpartners.com/insights/is-an-owners-representative-worth-it-villa/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (approved by Phil 25 Nov; scheduled in LinkedIn 25 Nov evening, 5:00 AM UK) |
 | 14 Dec | Mon | 131 decisions from plot to keys | Full guide: https://eastbridgestrategicpartners.com/insights/plot-to-keys-villa-owner-decisions-dubai/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (approved by Phil 25 Nov; scheduled in LinkedIn 25 Nov evening, 5:00 AM UK). Scheduled list checked 25 Nov ~17:50 UK: 19 posts, one a day 26 Nov to 14 Dec, all 5:00 AM |
+| 15 Dec | Tue | Changing a villa's layout: approvals (moved from 28 Nov) | Full guide: https://eastbridgestrategicpartners.com/insights/changing-villa-layout-dubai-approvals/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (text rewritten 27 Nov to the DM pattern; moved from 28 Nov to 15 Dec 5:00 AM UK via Modify schedule 27 Nov; Scheduled list checked: 18 posts, one a day 28 Nov to 15 Dec, all 5:00 AM) |
 
 Queue check 16 Nov: 10 posts scheduled in LinkedIn, 17–26 Nov, all at 5:00 AM UK.
 Queue check 17 Nov: 9 posts scheduled, 18–26 Nov, all at 5:00 AM UK; next 7 days covered, nothing added or changed. Company-page repost still not done by the daily task (prompt says do not repost). Company-page repost not done by the daily task (its prompt says "do not repost"); flagged to Phil.
@@ -286,6 +287,8 @@ Queue check 27 Nov (~9:05 UAE, on time; Browser 2 fddc85a8… now signed in as t
 27 Nov (~18:00 UAE, Phil live) RESULTS, DM over-design post at ~9h: **33,576 impressions, 23,751 members reached, 99% out of network**, 32 reactions, 7 comments, 3 reposts, 7 saves, 1 send; 79 profile viewers and **29 followers gained** from the post; 3 link visits (Premium button). Top: Senior 34%, Construction 25%, 10,001+ employees 15%, Dubai 6%, Project Manager 5%. No "boosted" label on the post (Boost button still offered), so read as organic. Previous organic best: 24 Nov authority post 1,399. Real comments: David Thurin (temporary works, same reuse habit), Sinan Api (MD, Visionarx: engineers' "safe side" over-design, welcomes DM intervention), Richard Joel K (HSE: copy-pasted RAMS); none answered yet at ~9h. Only one link comment now shows ("Full guide", pinned, 282 impressions); the bare-link duplicate is gone. Same pattern as 24 Nov, much stronger: named local authority + regulator action + money the owner was losing + builder's-side "why it happens" + a technical either/or question aimed at engineers/QSs/contractors.
 
 27 Nov (~18:30 UAE, Phil live): Phil confirmed the DM post was NOT boosted. Replied as Philip Chapman to all six real comments (David Thurin, Sinan Api, Uzair Qasim, Joe R., Richard Joel K, Mohamed AboKefo), each thanked by name with a short question back; Joe R. ("rip off the clients") answered in a measured way (caution, reuse and fee structures rather than intent). 28 Nov post rewritten to the 27 Nov pattern and edited in LinkedIn (see post texts). 29 Nov still holds the old text in LinkedIn.
+
+27 Nov (~19:30 UAE, Phil live): Phil asked for a client-facing post for 28 Nov with a strong image: Owers House cantilever post created and scheduled 28 Nov 5:00 AM UK with photo owers-house-01 (the layout post moved to 15 Dec, not deleted). Also replied to Joe R.'s second comment (soil test, basement vs open parking). Test for the next review: does an image + UK proof + owner-cost hook reach owners (Dubai share, profile views, link visits) as well as professionals? Note 6 Dec "Three Cornish houses" also features Owers House: consider swapping it for another project or topic.
 
 26 Nov evening (~21:20 UAE, Phil live): checklist post at 12h has 18 impressions, 9 reached, 74% in network, 1 repost, 0 reactions, 0 comments apart from the link. This is the weakest result so far (25 Nov contracts post: 176 impressions, 99 reached, 51% out of network). Phil added the link comment by hand at ~5h. The Eastbridge page did not repost it: the page ran its own checklist post (link in the body) 5h ago instead. The page also ran a "fly around the world" sourcing post 1 day ago, which is on the Do-not-use list. Likely causes: a checklist/download topic (these always stay in network), a generic first line, the late link, and possibly the account itself was held back (security check this morning after 64 connection requests in 2 days; unproven). The pattern rewrite did NOT rescue the checklist, so: no more checklist or download posts unless Phil asks for one.
 
@@ -564,7 +567,34 @@ The full explainer: link in the first comment 👇
 
 #DubaiMunicipality #DubaiBuildingCode #DubaiVillas #VillaConstruction #DubaiRealEstate
 
-### 28 Nov — changing a villa's layout (REWRITTEN 27 Nov evening at Phil's request, to the 27 Nov winning pattern; LinkedIn edited 27 Nov, "Post schedule updated" seen, 5:00 AM UK)
+### 28 Nov — Owers House: the cantilever (NEW 27 Nov evening, Phil's idea; image post)
+Image: Owers House, owers-house-01 (src/static/assets/img/owers-house-01-1280.webp), photo James Morris. Alt text: "Owers House, Feock, Cornwall: a contemporary house whose glazed living wing cantilevers out over a planted, sloping garden."
+Facts from /work/owers-house/ (200) and /insights/villa-construction-cost-dubai/. Aim: reach owners planning contemporary villas, using the UK build record as proof.
+
+If your villa design has a cantilever, don't budget for it like the rest of the house.
+
+A cantilevered, glass-heavy villa is not the same building at the same rate as a simple two-storey box. Cantilevers, long spans and frameless glazing are common in District One, Emirates Hills and Dubai Hills.
+
+This is Owers House in Cornwall, built by my company, P Chapman Construction. The living wing projects out over a falling site to take in the estuary view. It was featured on Grand Designs and won a RIBA South West Award in 2016.
+
+For 21 years I was the builder. A cantilever is never just structure. It ties together:
+
+• The structural engineer's design
+• Frameless glazing and the façade
+• Finishing trades, to tight tolerances
+• A sequence planned from the start
+
+Decide those at design stage, not on site.
+
+Owners and architects: is a cantilever worth what it costs, or would you spend that money elsewhere?
+
+The full project: link in the first comment 👇
+
+Photo: James Morris
+
+#DubaiVillas #EmiratesHills #VillaConstruction #Architecture #GrandDesigns
+
+### 15 Dec (moved from 28 Nov) — changing a villa's layout (REWRITTEN 27 Nov evening at Phil's request, to the 27 Nov winning pattern; LinkedIn edited 27 Nov, "Post schedule updated" seen, 5:00 AM UK)
 Partitioning a living room in a Dubai villa can need a permit. Most owners assume internal work is exempt.
 
 A Dubai lawyer writing in Khaleej Times advised that even adding a room with a partition needs a permit under Local Order No. 3 of 1999. In a master community the developer's consent comes first: Nakheel and Emaar both require it.
