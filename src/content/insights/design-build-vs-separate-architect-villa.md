@@ -88,7 +88,7 @@ This is the honest weakness of the route. Under design and build, the designer w
 
 In practice you have three ways to keep the design honest:
 
-- **Keep your own registered consultant** to review the contractor's design against your requirements, the Dubai Building Code and your budget. This costs a fee, but it gives you a designer who works for you.
+- **Keep your own registered consultant** to review the contractor's design against your requirements, the Dubai Building Code and your budget. This costs a fee, but it gives you a designer who works for you; see [what villa design fees usually cover](/insights/design-fees-villa-dubai/).
 - **Write review periods into the contract**, so that design packages come to you for comment before work proceeds. Make it "review and comment" rather than approval, so the contractor's design responsibility stays where it belongs.
 - **Have an owner's representative review the commercial side**: specification changes, value engineering proposals, allowances and the effect of each design decision on cost and programme.
 

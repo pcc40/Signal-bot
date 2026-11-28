@@ -74,7 +74,7 @@ Always read the contractor's list of exclusions before comparing totals. Two bid
 
 ### Consultant and design fees
 
-Optimal Engineering puts full design and engineering at 6–12% of the construction contract value, with fixed-fee packages of AED 35k–150k for simpler projects. At the other end, Engel & Völkers quotes AED 50k–150k for design, engineering and permits, which reflects a much simpler scope, typically a standard villa on a standard plot. A bespoke luxury villa sits firmly at the percentage end.
+Optimal Engineering puts full design and engineering at 6–12% of the construction contract value, with fixed-fee packages of AED 35k–150k for simpler projects. At the other end, Engel & Völkers quotes AED 50k–150k for design, engineering and permits, which reflects a much simpler scope, typically a standard villa on a standard plot. A bespoke luxury villa sits firmly at the percentage end. Our guide to [villa design fees](/insights/design-fees-villa-dubai/) explains what each kind of fee usually covers and leaves out.
 
 Your consultant must be registered with Dubai Municipality. Under Dubai Law No. 14 of 2025, only registered consultancies may practise as engineering consultants, and the consultant's fee normally covers the statutory site role during construction as well as design. Check exactly which stages are in the fee before you sign.
 

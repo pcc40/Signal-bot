@@ -113,6 +113,7 @@ POST_IMG = {
     "how-long-to-build-a-villa-dubai": "uae-dubai-hills-estate-05",
     "stalled-villa-project-dubai": "uae-palm-jumeirah-02",
     "design-build-vs-separate-architect-villa": "uae-dubai-hills-estate-02",
+    "design-fees-villa-dubai": "uae-dubai-hills-estate-05",
     "owner-site-visits-villa-build": "uae-dubai-hills-estate-02",
     # the builder's view: UK photographs, captioned as P Chapman Construction's work
     "what-the-contractor-knows": "quay-house-02",

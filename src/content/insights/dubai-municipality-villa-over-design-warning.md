@@ -54,7 +54,7 @@ From the contractor's side, the reasons are usually ordinary rather than siniste
 
 - **Caution is free for the designer.** A heavier structure carries less risk for the engineer, and the owner pays for it.
 - **Speed.** Reusing a conservative design from a previous villa is quicker than optimising a new one.
-- **Fees linked to cost.** Where a fee is a percentage of construction cost, there is no reward for making the building cheaper.
+- **Fees linked to cost.** Where a fee is a percentage of construction cost, there is no reward for making the building cheaper. Our guide to [villa design fees in Dubai](/insights/design-fees-villa-dubai/) explains how fees are usually structured.
 - **Nobody asks.** Most owners never see a structural drawing, and the contractor is paid to build what is drawn.
 
 The Dubai Building Code already contains the safety margins the authority considers necessary. Building beyond it does not buy meaningful extra safety. It buys concrete and steel.
