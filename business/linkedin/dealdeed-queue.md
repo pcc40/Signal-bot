@@ -30,7 +30,8 @@ Diagnosis 24 Nov (Windsor.ai linkedin_organic, account 146955358): 13 posts 11�
 
 ## Queued
 RESUMED (Phil, live, 28 Nov ~22:00 UAE): "lets start it again from tommorow". The 26 Nov hold is lifted; daily posting restarts Sun 29 Nov.
-28 Nov ~18:00 UTC: the three posts below are written and carded but NOT yet scheduled in LinkedIn: Chrome did not respond on either browser (fddc85a8 or 78b31cb7). Next run: schedule any of these whose date is still ahead, 5:00 AM, card first.
+28 Nov ~19:30 UTC: all three posts below SCHEDULED in LinkedIn (deviceId fddc85a8, "Browser 1"), card first, 5:00 AM GMT; scheduled list confirmed Sun 29, Mon 30, Tue 1 Dec, one each, with images. First comments still to add once each post is live.
+NOTE 28 Nov: admin view still shows the banner "Only page admins can see this page. It's been removed because it goes against our Professional Community Policies." and 0 followers. Posting resumed on Phil's instruction regardless.
 
 ### Sun 29 Nov 2026, 09:00 UAE — Opportunity: ready now or a bigger plot in 2028? Al Furjan vs Athlon (card: cards/2026-11-29-ready-vs-handover.png)
 Keys this year, or a bigger plot in 2028? Two three-bedroom townhouses on the desk pose exactly that choice.
@@ -135,3 +136,4 @@ First comment (add once live, remove the link preview): https://dealdeed.ae/desk
 | Fri 27 Nov 05:00 UK (09:00 UAE) | How the desk works: the DealDeed Standard, five tests — PDF carousel | Posted per schedule (not re-checked in LinkedIn; page hold 26–28 Nov) |
 | Sat 28 Nov 05:00 UK (09:00 UAE) | Seller guide: missed an off-plan payment — PDF carousel | Posted per schedule (not re-checked in LinkedIn; page hold 26–28 Nov) |
 | 28 Nov ~18:00 UTC | RESUME: Phil said "lets start it again from tommorow". Sun 29 (Al Furjan vs Athlon), Mon 30 (buyer briefs R-004/R-002) and Tue 1 Dec (Burj Khalifa vs DAMAC Hills) written and carded from dealdeed.ae/desk of 28 Nov | NOT scheduled: Chrome unresponsive on both browsers (fddc85a8, 78b31cb7). Phil told in session |
+| 28 Nov ~19:30 UTC | Sun 29 (Al Furjan vs Athlon), Mon 30 (two cash buyer briefs) and Tue 1 Dec (Burj Khalifa vs DAMAC Hills) scheduled with cards; site re-checked 28 Nov, figures unchanged. Fri 27 / Sat 28 carousels confirmed live in admin | Scheduled (deviceId fddc85a8, "Browser 1"); queue confirmed: Sun 29, Mon 30, Tue 1 Dec, one per day, all 5:00 AM. Page still shows LinkedIn "removed" banner, 0 followers; Fri 27 post 3 impressions |
