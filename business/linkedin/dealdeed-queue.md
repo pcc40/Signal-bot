@@ -29,62 +29,60 @@ Diagnosis 24 Nov (Windsor.ai linkedin_organic, account 146955358): 13 posts 11�
 5. Track: each run, pull last-7-day post impressions/unique impressions with Windsor.ai (linkedin_organic, account 146955358) and note them in the log row.
 
 ## Queued
-(Rewritten 23 Nov for engagement at Phil's request; edited in LinkedIn, cards unchanged, all 5:00 AM.)
+RESUMED (Phil, live, 28 Nov ~22:00 UAE): "lets start it again from tommorow". The 26 Nov hold is lifted; daily posting restarts Sun 29 Nov.
+28 Nov ~18:00 UTC: the three posts below are written and carded but NOT yet scheduled in LinkedIn: Chrome did not respond on either browser (fddc85a8 or 78b31cb7). Next run: schedule any of these whose date is still ahead, 5:00 AM, card first.
 
-### Thu 26 Nov 2026, 09:00 UAE — Abu Dhabi launch radar: five releases under AED 5m (card: cards/2026-11-26-abu-dhabi-under-5m.png)
-From AED 950,000 to AED 4.6m: five Abu Dhabi launches you can still buy into for under AED 5m.
+### Sun 29 Nov 2026, 09:00 UAE — Opportunity: ready now or a bigger plot in 2028? Al Furjan vs Athlon (card: cards/2026-11-29-ready-vs-handover.png)
+Keys this year, or a bigger plot in 2028? Two three-bedroom townhouses on the desk pose exactly that choice.
 
-Cheapest first:
-• Radisson Residences Tower 3, Al Reem: studios from AED 950,000, 40/60 plan, at registration
-• The Canopies Sanctuary, Yas Island (Aldar): studios from AED 1.66m, 55/45, released 25 November
-• Sobha City River Cove, Al Bahyah: 1 and 2-bedroom apartments from AED 2.34m
-• Al Ghadeer Parks (Aldar): 3-bed townhouses c. AED 2.4m, 55/45, handover Q2 2031
-• Ramhan Island Villas (Eagle Hills): villas c. AED 4.6m at launch, 10/40/50
+Al Furjan: 3-bedroom plus maid's room, upgraded, ready to move, with an enlarged closed kitchen. AED 3.2M.
 
-The entry prices span almost five times, and the payment plans vary just as much. For many buyers the plan decides the shortlist before the price does.
+Athlon by Aldar, Dubailand: 3-bedroom on a 2,000 sq ft plot, larger than most in the community. AED 3.05M, which is AED 167,000 under what the owner paid in 2024. Handover 2028, with the balance on Aldar's plan.
 
-These are developers' launch figures and they move as homes are allocated.
+The prices are close. What separates them is time: one can be lived in or let from day one, the other asks a buyer to fund a plan and wait, in return for more land and a seller taking a loss.
 
-Which would you shortlist for a first Abu Dhabi purchase, and why?
+Agents: for a family buyer at around AED 3M, how often does "ready now" beat the better plot?
 
-Every release, with plans and handover dates: link in the first comment.
-First comment (add once live): https://dealdeed.ae/launches?utm_source=linkedin&utm_medium=social&utm_campaign=launch-radar
+Both verified before introduction. Ask the desk: link in the first comment.
+First comment (add once live, remove the link preview): https://dealdeed.ae/desk?utm_source=linkedin&utm_medium=social&utm_campaign=wk2026-11-30
 
-#AbuDhabiRealEstate #OffPlan #DealDeed
+#DealDeed #DubaiRealEstate #Townhouses
 
-### Fri 27 Nov 2026, 09:00 UAE — How the desk works: the DealDeed Standard, five tests — PDF CAROUSEL (doc: cards/2026-11-27-five-tests-carousel.pdf, title "The DealDeed Standard: five tests every deal must pass"; single card 2026-11-27-five-tests.png kept but not used)
-Two five-bedroom villas in Tilal Al Ghaf, on the same day: one at AED 1,376 per sq ft, the other at AED 2,117.
+### Mon 30 Nov 2026, 09:00 UAE — Buyer briefs: two cash buyers who want evidence, not a sticker discount (card: cards/2026-11-30-buyer-briefs-distress.png)
+Two cash buyers on the desk will not pay for a sticker discount. They want evidence.
 
-That spread, from the transactions behind our Q1 resale benchmark of AED 2,053 per sq ft, is why a single "below market" price claim means very little on its own.
+Brief one: a 3–4 bedroom townhouse or villa in any prime Dubai area, sweet spot AED 3–4M. Distress-evidenced or clearly below current market only.
 
-So before any deal reaches the DealDeed register, it has to pass five tests. Swipe through them below.
+Brief two: a 1–2 bedroom waterfront apartment from a reputable developer, AED 1–2.5M depending on project. The seller must be exiting below their paid-in equity, verified.
 
-Fail one and the deal is declined. If it benchmarks at parity with DLD, we say so rather than dress it up.
+Both ask for verified pricing evidence at submission. That is the line between a motivated seller and an optimistic one: a statement of account and registered transactions, not a portal headline.
 
-Agents: which "discount" do you see most often that does not survive a look at the registered transactions?
+If you hold matching stock, listed or not, submit it. Introduction terms are agreed in writing before any parties are connected, and your client stays yours.
 
-The full Standard: link in the first comment.
-First comment (add once live): https://dealdeed.ae/the-standard?utm_source=linkedin&utm_medium=social&utm_campaign=wk2026-11-23
+Agents: what evidence do you ask a seller for before you call a price "below market"?
 
-#DealDeed #DubaiRealEstate #TilalAlGhaf
+Submit stock: link in the first comment.
+First comment (add once live, remove the link preview): https://dealdeed.ae/desk?utm_source=linkedin&utm_medium=social&utm_campaign=wk2026-11-30#briefs
 
-### Sat 28 Nov 2026, 09:00 UAE — Seller guide: missed an off-plan payment — PDF CAROUSEL (doc: cards/2026-11-28-missed-payment-carousel.pdf, title "Missed an off-plan payment in Dubai? What happens next"; source dealdeed.ae/insights/missed-off-plan-payment-dubai)
-Missed an off-plan payment in Dubai? The late charge is rarely what costs you. The retention is.
+#DealDeed #DubaiRealEstate #BuyerBrief
 
-Penalties on an overdue instalment commonly run at 1–2% a month, and many developers allow a grace period of 15 to 30 days. Caught early, it is a manageable problem.
+### Tue 1 Dec 2026, 09:00 UAE — Opportunity: address or space? Burj Khalifa 2-bed vs DAMAC Hills 5-bed (card: cards/2026-12-01-address-or-space.png)
+AED 8.5M for an address, or AED 11.5M for space? Two new additions to the desk make the choice plain.
 
-Let arrears build and the DLD serves notice, typically 30 days. If the contract is then cancelled, the developer may keep up to 25% of the price on a project under 60% complete, and up to 40% between 60% and 80%.
+Burj Khalifa: a 2-bedroom designer residence with a full Dubai Fountain view from every room. AED 8.5M.
 
-The exit most owners miss: once the developer's minimum threshold is paid, often 30–40%, the contract can usually be assigned to a buyer who clears the arrears.
+DAMAC Hills 1: a 5-bedroom golf-course villa, with the full course view from the pool terrace, vacant on transfer. AED 11.5M.
 
-The four steps, in order, are in the guide below. General information, not legal advice.
+One buys the most recognised address in the city and the Fountain from every room. The other buys three more bedrooms, a pool and possession on the day of transfer.
 
-Agents: how early do your off-plan clients tell you they are struggling with a payment?
+For an end user the answer is usually obvious. For an investor it depends on who the next buyer will be.
 
-Ask the desk: link in the first comment.
-First comment (add once live, remove the link preview before posting): https://dealdeed.ae/insights/missed-off-plan-payment-dubai?utm_source=linkedin&utm_medium=social&utm_campaign=wk2026-11-23
+Agents and investors: at this level, which resells more easily in Dubai today, the trophy apartment or the family villa?
 
-#DealDeed #DubaiRealEstate #OffPlan
+Photos and brochures for both: link in the first comment.
+First comment (add once live, remove the link preview): https://dealdeed.ae/desk?utm_source=linkedin&utm_medium=social&utm_campaign=wk2026-11-30
+
+#DealDeed #DubaiRealEstate #LuxuryProperty
 
 ## Posted / scheduled log
 | Date | Post | Status |
@@ -134,3 +132,6 @@ First comment (add once live, remove the link preview before posting): https://d
 | 26 Nov ~17:30 UTC | PAGE REMOVED BY LINKEDIN: admin view shows "Only page admins can see this page. It's been removed because it goes against our Professional Community Policies." | Run stopped: Sun 29 Nov NOT written or scheduled, first comment on 26 Nov post not added, scheduled list not re-checked. Phil notified. No further posting until Phil has resolved the restriction with LinkedIn and says to resume. |
 | 27 Nov ~13:30 UTC | Daily run HELD: playbook says no posting until Phil resolves the 26 Nov page removal and says to resume; no resume instruction found. Phil's 26 Nov notes also ask to keep automated LinkedIn activity to a minimum, so LinkedIn was not opened. Sun 29 and Mon 30 NOT written or scheduled; Fri 27 / Sat 28 status not checked. | Phil notified |
 | 28 Nov ~16:30 UTC | Daily run HELD again: still no resume instruction from Phil after the 26 Nov page removal (26 Nov notes say the page looked restored in member view, but the playbook requires Phil to say resume). LinkedIn not opened. Sun 29, Mon 30 and Tue 1 Dec NOT written or scheduled; status of Fri 27 / Sat 28 posts not checked. | Phil notified |
+| Fri 27 Nov 05:00 UK (09:00 UAE) | How the desk works: the DealDeed Standard, five tests — PDF carousel | Posted per schedule (not re-checked in LinkedIn; page hold 26–28 Nov) |
+| Sat 28 Nov 05:00 UK (09:00 UAE) | Seller guide: missed an off-plan payment — PDF carousel | Posted per schedule (not re-checked in LinkedIn; page hold 26–28 Nov) |
+| 28 Nov ~18:00 UTC | RESUME: Phil said "lets start it again from tommorow". Sun 29 (Al Furjan vs Athlon), Mon 30 (buyer briefs R-004/R-002) and Tue 1 Dec (Burj Khalifa vs DAMAC Hills) written and carded from dealdeed.ae/desk of 28 Nov | NOT scheduled: Chrome unresponsive on both browsers (fddc85a8, 78b31cb7). Phil told in session |
