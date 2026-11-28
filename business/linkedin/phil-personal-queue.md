@@ -273,7 +273,7 @@ Claude in Chrome was not reachable from this cloud run (no claude-in-chrome or e
 | 16 Nov | Renovation mistakes | 136 | 57 | 31% | 1 | 1 | ~47 min | day total 7 |
 | 15 Nov | Plot checks | 472 | 220 | 55% | 0 | 5 | – | day total 10 |
 
-Organic average 15–27 Nov (12 posts with figures, boosted excluded): ~3,076 impressions with the DM post, ~304 without it; median ~187. Eastbridge page: 0–47 impressions a day over 15–26 Nov, 10 organic followers gained.
+Organic average 15–27 Nov (12 posts with figures, boosted excluded): ~3,074 impressions with the DM post, ~301 without it (11 posts); median ~182. Eastbridge page: 0–47 impressions a day over 15–26 Nov, 10 organic followers gained.
 
 Takeaways:
 1. No new evidence tonight: 28 Nov has no figures, so the image + UK proof + cost-warning test (no authority in the first line) is still open. Read it in the next run with Chrome or from Phil's live session.
