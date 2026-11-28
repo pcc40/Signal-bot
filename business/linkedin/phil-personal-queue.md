@@ -309,7 +309,7 @@ Changed tonight (file only; LinkedIn NOT edited, no browser):
 | 26 Nov | Thu | Villa owner checklist | Free download: https://eastbridgestrategicpartners.com/guides/villa-owner-checklist/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Scheduled for 9:00 UAE (not verified). Daily task ~9:05 UAE could NOT add the link comment or the Eastbridge repost: Browser 1 was signed out of LinkedIn and stopped at a reCAPTCHA security check; Browser 2 is signed in to a different, empty "Philip Chapman" account (philip-chapman-9a9258449, 0 followers). Phil to sign in and add both by hand. Link comment added by Phil ~5h. Eastbridge repost done 27 Nov ~9:10 UAE (catch-up, toast seen; https://www.linkedin.com/feed/update/urn:li:activity:7531582526260256769/) |
 | 27 Nov | Fri | Dubai Municipality over-design warning | Full guide: https://eastbridgestrategicpartners.com/insights/dubai-municipality-villa-over-design-warning/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Posted (live 9:00 UAE; link comment in ~9:06 UAE, but a second, bare-link comment from elsewhere landed ~1 min earlier: DUPLICATE, flagged to Phil to delete one; reposted on Eastbridge page ~9:07 UAE, toast seen; 23 impr. at ~6m; https://www.linkedin.com/feed/update/urn:li:activity:7531944902230753280/) |
 | 28 Nov | Sat | Owers House: the cantilever (UK build proof, image post, client-facing) | The project: https://eastbridgestrategicpartners.com/work/owers-house/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Posted (live 9:00 UAE; link comment by Phil, bare link, pinned (in when the daily task ran; task fired late ~21:55 UAE, so no second comment); reposted on Eastbridge page ~22:15 UAE, toast seen; 207 impr. at ~12h, 1 reaction, 14 impr. on the link comment; https://www.linkedin.com/feed/update/urn:li:activity:7532307290926780416/) |
-| 29 Nov | Sun | Refresh, refit or full renovation | Full guide: https://eastbridgestrategicpartners.com/insights/refresh-refit-or-full-villa-renovation/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (scheduled 22 Nov, 5:00 AM UK; text REWRITTEN 28 Nov ~22:40 UAE at Phil's request to the DM pattern and EDITED in LinkedIn, "Post schedule updated" seen, Scheduled list shows new text at 29 Nov 5:00 AM) |
+| 29 Nov | Sun | Refresh, refit or full renovation | Full guide: https://eastbridgestrategicpartners.com/insights/refresh-refit-or-full-villa-renovation/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (scheduled 22 Nov, 5:00 AM UK; text REWRITTEN 28 Nov (two passes, final ~23:10 UAE) at Phil's request to the DM pattern and EDITED in LinkedIn; backup link-comment/repost check scheduled 29 Nov 9:25 UAE in case the 9:04 task fails again, "Post schedule updated" seen, Scheduled list shows new text at 29 Nov 5:00 AM) |
 | 30 Nov | Mon | Changing a villa's exterior | Full guide: https://eastbridgestrategicpartners.com/insights/villa-exterior-changes-dubai/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (scheduled in LinkedIn 23 Nov, 5:00 AM UK). Text REWRITTEN in this file 27 Nov nightly review; LinkedIn NOT edited 27 Nov (no browser): edit before 30 Nov 5:00 AM UK, or the old text posts |
 | 1 Dec | Tue | Springs, Meadows and Lakes renovation | Full guide: https://eastbridgestrategicpartners.com/insights/springs-meadows-lakes-villa-renovation/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (scheduled in LinkedIn 24 Nov, 5:00 AM UK) |
 | 2 Dec | Wed | Renovating a villa in Abu Dhabi | Full guide: https://eastbridgestrategicpartners.com/insights/villa-renovation-abu-dhabi/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (scheduled in LinkedIn 25 Nov, 5:00 AM UK). Text REWRITTEN in this file 27 Nov nightly review; LinkedIn NOT edited 27 Nov (no browser): edit before 2 Dec 5:00 AM UK, or the old text posts |
@@ -687,20 +687,20 @@ Who approves what: link in the first comment 👇
 
 #DubaiMunicipality #Nakheel #Emaar #VillaRenovation #DubaiVillas
 
-### 29 Nov — refresh, refit or full renovation (REWRITTEN 28 Nov ~22:40 UAE at Phil's request to the 27 Nov DM pattern; LinkedIn EDITED 28 Nov, "Post schedule updated" seen, still 29 Nov 5:00 AM UK)
-Painting a Dubai villa no longer needs a maintenance permit: Dubai Municipality said so in 2023. A refit is a different matter, and it's where renovation budgets run away.
+### 29 Nov — refresh, refit or full renovation (REWRITTEN 28 Nov ~23:10 UAE at Phil's request, second pass, to the 27 Nov DM pattern; LinkedIn EDITED 28 Nov, "Post schedule updated" seen, Scheduled list shows the new first line at 29 Nov 5:00 AM UK)
+Dubai Municipality dropped the maintenance permit for painting in 2023. Read that as a green light for a villa refit, and you can end up paying twice.
 
-Emaar's Arabian Ranches guidance is clear. Interior painting and regular maintenance: no NOC. Any alteration to the villa: Emaar's approval first. Most refits are alterations.
+Emaar's Arabian Ranches guidance: interior painting and regular maintenance need no NOC. Any alteration to the villa needs Emaar's approval first. Most refits are alterations.
 
 For 21 years I was the builder. The jobs that ran away usually started as refits. Then the strip-out found:
 
 • Failed drainage
-• Wiring that wouldn't pass
+• Wiring that wouldn't pass inspection
 • Tired waterproofing
 
-Each one priced as a variation, with the crew waiting.
+Each one a variation, with the crew waiting. Worse is the half-way house: new kitchens and bathrooms in front of old pipes and wiring. When those fail, the new finishes come out.
 
-The fix isn't negotiating harder on site. It's before you choose the level: a survey with some opening-up, then the approvals that level really needs.
+The fix comes before you choose the level: a survey with some opening-up, then the approvals that level really needs.
 
 Contractors and MEP engineers: when an older villa's walls open, what turns up first, old wiring or failed waterproofing?
 
@@ -708,7 +708,7 @@ The full guide: link in the first comment 👇
 
 #DubaiMunicipality #Emaar #VillaRenovation #DubaiVillas #DubaiRealEstate
 
-(Earlier versions: 22 Nov LinkedIn text "Does your villa need a refresh, a refit or a full renovation? The house usually decides, not the brief."; 26 Nov file rewrite "AED 120 per sq ft, or AED 450 and up?…". Why changed (Phil, 28 Nov: "today did terrible compared to Friday"): 28 Nov Owers House (cost-warning hook, no authority) 207 impr. at ~12h vs 27 Nov DM post 52,010. So the lead is now a named authority + its 2023 rule, then a developer rule (Emaar Arabian Ranches NOC), then "you may be wrong / budgets run away", builder bullets, technical either/or for contractors and MEP engineers, #DubaiMunicipality as lead tag. 144 words; page 200, every fact on the page.)
+(Earlier versions: 28 Nov ~22:40 first pass "Painting a Dubai villa no longer needs a maintenance permit: Dubai Municipality said so in 2023…"; second pass adds the money line "you can end up paying twice" (backed by the page's half-way-house section), "pass inspection", 160 words. 22 Nov LinkedIn text "Does your villa need a refresh, a refit or a full renovation? The house usually decides, not the brief."; 26 Nov file rewrite "AED 120 per sq ft, or AED 450 and up?…". Why changed (Phil, 28 Nov: "today did terrible compared to Friday"): 28 Nov Owers House (cost-warning hook, no authority) 207 impr. at ~12h vs 27 Nov DM post 52,010. So the lead is now a named authority + its 2023 rule, then a developer rule (Emaar Arabian Ranches NOC), then "you may be wrong / budgets run away", builder bullets, technical either/or for contractors and MEP engineers, #DubaiMunicipality as lead tag. 144 words; page 200, every fact on the page.)
 
 ### 30 Nov — changing a villa's exterior (REWRITTEN 27 Nov nightly review to the 27 Nov DM pattern; LinkedIn NOT edited, still holds the 23 Nov text)
 Emaar's guidance for Arabian Ranches says external changes that alter a villa's look are not permitted. A finished design that ignores the guidelines usually comes back, and the redesign costs time and fees.
