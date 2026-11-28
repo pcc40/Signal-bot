@@ -325,3 +325,13 @@ The P Chapman Vimeo films stopped playing on 11 Nov 2026 ("This video isn't avai
 - Calculator: hidden hint no longer leaves a gap on phones.
 - Chinese pages use system fonts (no web-font download); "zh" removed from FONTS in tools/i18n.py.
 - Dead Dubai Building Code source links replaced (dm.gov.ae page, ICC article). The stgportalnew.dm.gov.ae PDF link in glossary.py and renovate-or-rebuild could not be checked from the build machine and is unchanged.
+
+## Outlook sending rule (Phil, 28 Nov 2026): no cross-brand signatures or logos
+
+On 28 Nov a thank-you email to the first website lead went from the Eastbridge mailbox with the Primo logo attached. Cause: a new email opened on another account, Outlook auto-inserted that account's default (Primo) signature, and clearing the body text left its logo image attached. Never again:
+
+1. Never clear or edit an auto-inserted signature. If a new email opens with the wrong account or any signature that is not the sending business's, Discard it and start again.
+2. Start an Eastbridge email from the Eastbridge mailbox: select the philip@eastbridgestrategicpartners.com Inbox first, then New Email, so From and the default signature are Eastbridge from the start.
+3. Before Send, check all three and screenshot them: From is the right account; the only signature and logo are that business's; the attachment strip is empty apart from files meant to be sent. If any check fails, Discard and rebuild.
+4. After sending, open the Sent item and confirm no unexpected attachment.
+The same applies in reverse to PCC and Primo emails.
