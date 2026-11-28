@@ -252,6 +252,41 @@ Changed tonight (file only; LinkedIn NOT edited, no browser):
 - **LinkedIn still holds the old 30 Nov and 2 Dec texts.** Edit them before 30 Nov / 2 Dec 5:00 AM UK, or the old texts post (they are not bad, just the older pattern).
 - Rules unchanged tonight (the 27 Nov rules already cover the evidence).
 
+## Nightly review 28 Nov 2026 (~22:00 UAE, automated; NO live LinkedIn data)
+
+Claude in Chrome was not reachable from this cloud run (no claude-in-chrome or enable tool after 4 tries, 21:47–21:56 UAE), so nothing was read or edited in LinkedIn. Personal-post figures are the latest in this file; 28 Nov (Owers House image post) has no figures. "Eastbridge page" = the page's own posts from Windsor (linkedin_organic, account 146962089, last 14 days, pulled ~21:50 UAE; Windsor's data ends 26 Nov and it does not report the page's reposts of Phil's posts).
+
+| Posted | Topic | Impr. | Reached | Out-of-network | React. | Comments | Link comment | Eastbridge page |
+|---|---|---|---|---|---|---|---|---|
+| 28 Nov | Owers House cantilever (image, UK proof) | no data | – | – | – | – | planned ~60 min (not verified) | – (Windsor ends 26 Nov) |
+| 27 Nov | DM over-design warning | 33,576 (~9h) | 23,751 | 99% | 32 | 7 (6 real) | ~6 min | – (repost only) |
+| 26 Nov | Villa owner checklist (account restricted) | 18 (~12h) | 9 | 26% | 0 | 0 real | ~5h | 9 (own checklist post); page day total 0 |
+| 25 Nov | Contracts: variations and delays | 176 | 99 | 51% | 1 | 1 | ~7 min | page day total 19 |
+| 24 Nov | Which authority approves your villa | 1,399 | 790+ | 91% | 3 | 5 | ~55 min | 43 (own post); day total 32 |
+| 23 Nov | Owner's rep vs PM vs consultant | 125 | 80 | 60% | 0 | 1 | ~75 min | day total 0 |
+| 22 Nov | Three bids: take the lowest? | 203 | 108 | 50% | 1 | 4 | ~8 min | day total 1 |
+| 21 Nov | Kitchen & bathroom costs | 362 | 216 | 67% | 2 | 4 | ~60 min | day total 10 |
+| 20 Nov | Defects liability period | 103 | 40 | 36% | 0 | 1 | ~10 min | 43 (op-ed post); day total 47 |
+| 19 Nov | Calculator embed (boosted, excluded) | 9,628 | – | – | 49 | 3 | ~7 min | 21; day total 27 |
+| 18 Nov | Building from the UK | 134 | 66 | 42% | 1 | 1 | ~8 min | 18; day total 6 |
+| 17 Nov | Renovate or rebuild | 187 | 83 | 40% | 1 | 1 | ~3 min | 18; day total 9 |
+| 16 Nov | Renovation mistakes | 136 | 57 | 31% | 1 | 1 | ~47 min | day total 7 |
+| 15 Nov | Plot checks | 472 | 220 | 55% | 0 | 5 | – | day total 10 |
+
+Organic average 15–27 Nov (12 posts with figures, boosted excluded): ~3,076 impressions with the DM post, ~304 without it; median ~187. Eastbridge page: 0–47 impressions a day over 15–26 Nov, 10 organic followers gained.
+
+Takeaways:
+1. No new evidence tonight: 28 Nov has no figures, so the image + UK proof + cost-warning test (no authority in the first line) is still open. Read it in the next run with Chrome or from Phil's live session.
+2. The 27 Nov rules still rest on two posts (24 Nov 1,399, 27 Nov 33,576). Of the queued 29 Nov–4 Dec posts, 30 Nov and 2 Dec (rewritten 27 Nov) and now 3 Dec follow that pattern; 1 Dec and 4 Dec are close (named developer/authority and a two-way professional question) and were left alone.
+3. Link-timing test: no new data. Still weak after 27 Nov (best post had its link at ~6 min).
+4. Eastbridge page second signal unchanged: its own posts reach 9–43 impressions; all real reach comes from Phil's profile.
+
+Changed tonight (file only; LinkedIn NOT edited, no browser):
+- 29 Nov (tomorrow): NOT touched, by Phil's 27 Nov instruction (hold until he has seen 28 Nov). The old 22 Nov text in LinkedIn will post at 5:00 AM UK unless Phil changes it; the rewritten version is in this file if he wants it.
+- 3 Dec rewritten to the 27 Nov pattern: old first line "Extending your villa in Dubai? The developer may charge you before the contractor does." → new "Jumeirah Islands owners told Gulf News they were charged about AED 300 per sq ft for added floor area." Second line puts the money on it (~AED 150,000 on 500 sq ft, as the page works it out); source and date in one line (2018, Nakheel case by case); four short builder's-side "at the join" bullets from the page; technical either/or for engineers and contractors; #Nakheel as lead tag. ~140 words; page 200, every figure checked against it.
+- **LinkedIn still holds the old 30 Nov, 2 Dec and 3 Dec texts** (all three rewrites are in this file). Edit before each date's 5:00 AM UK, or the old texts post (not bad, just the older pattern).
+- Rules unchanged (no new evidence).
+
 ## Schedule
 
 > Tracking (14 Nov): queued links now carry `?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily`. Post the link exactly as written. The LinkedIn app often strips the referrer, so without this Google Analytics files these visits under "direct" and we cannot see what LinkedIn brings. Use the same tag on any new link added to this queue.
@@ -273,12 +308,12 @@ Changed tonight (file only; LinkedIn NOT edited, no browser):
 | 25 Nov | Wed | Contracts: variations and delays | Full guide: https://eastbridgestrategicpartners.com/insights/villa-construction-contracts-uae/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Posted (link comment in ~9:07 UAE; reposted on Eastbridge page ~9:08 UAE, toast seen; 6 impr. at ~7m; https://www.linkedin.com/feed/update/urn:li:activity:7531220138071879680/) |
 | 26 Nov | Thu | Villa owner checklist | Free download: https://eastbridgestrategicpartners.com/guides/villa-owner-checklist/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Scheduled for 9:00 UAE (not verified). Daily task ~9:05 UAE could NOT add the link comment or the Eastbridge repost: Browser 1 was signed out of LinkedIn and stopped at a reCAPTCHA security check; Browser 2 is signed in to a different, empty "Philip Chapman" account (philip-chapman-9a9258449, 0 followers). Phil to sign in and add both by hand. Link comment added by Phil ~5h. Eastbridge repost done 27 Nov ~9:10 UAE (catch-up, toast seen; https://www.linkedin.com/feed/update/urn:li:activity:7531582526260256769/) |
 | 27 Nov | Fri | Dubai Municipality over-design warning | Full guide: https://eastbridgestrategicpartners.com/insights/dubai-municipality-villa-over-design-warning/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Posted (live 9:00 UAE; link comment in ~9:06 UAE, but a second, bare-link comment from elsewhere landed ~1 min earlier: DUPLICATE, flagged to Phil to delete one; reposted on Eastbridge page ~9:07 UAE, toast seen; 23 impr. at ~6m; https://www.linkedin.com/feed/update/urn:li:activity:7531944902230753280/) |
-| 28 Nov | Sat | Owers House: the cantilever (UK build proof, image post, client-facing) | The project: https://eastbridgestrategicpartners.com/work/owers-house/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (NEW 27 Nov evening at Phil's request; image owers-house-01, photo James Morris, alt text set; scheduled 5:00 AM UK, "Post scheduled" seen). Comment text is "The project: <link>" |
-| 29 Nov | Sun | Refresh, refit or full renovation | Full guide: https://eastbridgestrategicpartners.com/insights/refresh-refit-or-full-villa-renovation/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (scheduled in LinkedIn 22 Nov, 5:00 AM UK). Text REWRITTEN in this file 26 Nov nightly review; LinkedIn NOT edited (no browser): edit before 29 Nov 5:00 AM UK |
+| 28 Nov | Sat | Owers House: the cantilever (UK build proof, image post, client-facing) | The project: https://eastbridgestrategicpartners.com/work/owers-house/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (NEW 27 Nov evening at Phil's request; image owers-house-01, photo James Morris, alt text set; scheduled 5:00 AM UK, "Post scheduled" seen). Comment text is "The project: <link>". 28 Nov nightly: live status, link comment and figures NOT verified (no browser) |
+| 29 Nov | Sun | Refresh, refit or full renovation | Full guide: https://eastbridgestrategicpartners.com/insights/refresh-refit-or-full-villa-renovation/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (scheduled in LinkedIn 22 Nov, 5:00 AM UK). Text REWRITTEN in this file 26 Nov nightly review; LinkedIn NOT edited, and on HOLD by Phil (27 Nov) until he has seen 28 Nov: the old 22 Nov text posts unless Phil edits it before 29 Nov 5:00 AM UK |
 | 30 Nov | Mon | Changing a villa's exterior | Full guide: https://eastbridgestrategicpartners.com/insights/villa-exterior-changes-dubai/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (scheduled in LinkedIn 23 Nov, 5:00 AM UK). Text REWRITTEN in this file 27 Nov nightly review; LinkedIn NOT edited 27 Nov (no browser): edit before 30 Nov 5:00 AM UK, or the old text posts |
 | 1 Dec | Tue | Springs, Meadows and Lakes renovation | Full guide: https://eastbridgestrategicpartners.com/insights/springs-meadows-lakes-villa-renovation/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (scheduled in LinkedIn 24 Nov, 5:00 AM UK) |
 | 2 Dec | Wed | Renovating a villa in Abu Dhabi | Full guide: https://eastbridgestrategicpartners.com/insights/villa-renovation-abu-dhabi/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (scheduled in LinkedIn 25 Nov, 5:00 AM UK). Text REWRITTEN in this file 27 Nov nightly review; LinkedIn NOT edited 27 Nov (no browser): edit before 2 Dec 5:00 AM UK, or the old text posts |
-| 3 Dec | Thu | Extending your villa: the developer's charge | Full guide: https://eastbridgestrategicpartners.com/insights/villa-extension-dubai/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (approved by Phil 25 Nov; scheduled in LinkedIn 25 Nov, 5:00 AM UK, "Post scheduled" seen) |
+| 3 Dec | Thu | Extending your villa: the developer's charge | Full guide: https://eastbridgestrategicpartners.com/insights/villa-extension-dubai/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (approved by Phil 25 Nov; scheduled in LinkedIn 25 Nov, 5:00 AM UK, "Post scheduled" seen). Text REWRITTEN in this file 28 Nov nightly review; LinkedIn NOT edited 28 Nov (no browser): edit before 3 Dec 5:00 AM UK, or the old text posts |
 | 4 Dec | Fri | What your drawings don't say (quote review) | Full guide: https://eastbridgestrategicpartners.com/insights/contractor-quote-review-villa-dubai/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (approved by Phil 25 Nov; scheduled in LinkedIn 25 Nov, 5:00 AM UK, "Post scheduled" seen) |
 | 5 Dec | Sat | Survey before Form F (older villa) | Full guide: https://eastbridgestrategicpartners.com/insights/survey-older-villa-before-buying-dubai/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (approved by Phil 25 Nov; scheduled in LinkedIn 25 Nov, 5:00 AM UK, "Post scheduled" seen) |
 | 6 Dec | Sun | Three Cornish houses, filmed (UK build proof) | The films: https://eastbridgestrategicpartners.com/work/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (approved by Phil 25 Nov; scheduled in LinkedIn 25 Nov, 5:00 AM UK, "Post scheduled" seen) |
@@ -735,25 +770,27 @@ The full guide: link in the first comment 👇
 
 (Old LinkedIn text, 25 Nov, first line: "Renovating a villa in Abu Dhabi? Don't assume Dubai's rules apply." Closing question "Worked on villas in both emirates? Which approvals route was quicker?". Same link and label.)
 
-### 3 Dec — Extending your villa: the developer's charge (drafted and approved 25 Nov)
-Extending your villa in Dubai? The developer may charge you before the contractor does.
+### 3 Dec — Extending your villa: the developer's charge (approved 25 Nov; REWRITTEN 28 Nov nightly review to the 27 Nov DM pattern; LinkedIn NOT edited, still holds the 25 Nov text)
+Jumeirah Islands owners told Gulf News they were charged about AED 300 per sq ft for added floor area. On a 500 sq ft extension, that is around AED 150,000 before a single block is laid.
 
-In 2018, Gulf News reported Jumeirah Islands owners quoting about AED 300 per sq ft for added floor area. That's on top of the build.
+That was 2018, and Nakheel said applications are assessed case by case. Ask for today's charge in writing before anyone draws.
 
-The order matters:
-• The developer's answer, in writing
-• Then the authority permit
-• Then the full design
+For 21 years I was the builder, and extensions were a large part of that work. Budgets rarely broke on the new rooms. They broke at the join:
 
-From the builder's side: extension budgets rarely break on the new rooms. They break at the junction with the old house. The roof, the foundations, the AC that can't cope.
+• Foundations that settle differently
+• Water where new roof meets old wall
+• AC that can't cope
+• Finishes that won't match
 
-Get the developer's position and a proper look at the existing house before you pay for full drawings.
+The order: the developer's answer, then the permit, then the full design.
 
-Which takes longer in your experience: the developer's NOC or the building permit?
+Engineers and contractors: on an extension, what goes wrong first, the foundations or the roof junction?
 
 The full guide: link in the first comment 👇
 
-#VillaExtension #DubaiVillas #JumeirahIslands #Nakheel #VillaRenovation
+#Nakheel #JumeirahIslands #VillaExtension #DubaiVillas #VillaConstruction
+
+(Old LinkedIn text, 25 Nov, first line: "Extending your villa in Dubai? The developer may charge you before the contractor does." Closing question "Which takes longer in your experience: the developer's NOC or the building permit?". Same link and label.)
 
 ### 4 Dec — What your drawings don't say (quote review) (drafted and approved 25 Nov)
 Before you sign a villa contract in Dubai, list what your drawings don't say. The contractor already has.
