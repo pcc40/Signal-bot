@@ -387,6 +387,7 @@ Changed tonight (file only; LinkedIn NOT edited, no browser):
 | 13 Dec | Sun | Who on your team is paid only by you? | Full guide: https://eastbridgestrategicpartners.com/insights/is-an-owners-representative-worth-it-villa/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (approved by Phil 25 Nov; scheduled in LinkedIn 25 Nov evening, 5:00 AM UK) |
 | 14 Dec | Mon | 131 decisions from plot to keys | Full guide: https://eastbridgestrategicpartners.com/insights/plot-to-keys-villa-owner-decisions-dubai/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (approved by Phil 25 Nov; scheduled in LinkedIn 25 Nov evening, 5:00 AM UK). Scheduled list checked 25 Nov ~17:50 UK: 19 posts, one a day 26 Nov to 14 Dec, all 5:00 AM |
 | 15 Dec | Tue | Changing a villa's layout: approvals (moved from 28 Nov) | Full guide: https://eastbridgestrategicpartners.com/insights/changing-villa-layout-dubai-approvals/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (text rewritten 27 Nov to the DM pattern; moved from 28 Nov to 15 Dec 5:00 AM UK via Modify schedule 27 Nov; Scheduled list checked: 18 posts, one a day 28 Nov to 15 Dec, all 5:00 AM) |
+| 16 Dec | Wed | Nakheel NOC: approvals before the crew | Full guide: https://eastbridgestrategicpartners.com/insights/nakheel-noc-villa-renovation/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Schedule UNVERIFIED (29 Nov ~10:30 UAE, at Phil's request: text entered, "Posting at Wed, Dec 16, 5:00 AM" confirmed, Schedule clicked, then Browser 2 disconnected before the result could be seen. Check the Scheduled tab: should show 17 posts, 30 Nov–16 Dec; if 16 Dec is missing, schedule the text below) |
 
 Queue check 16 Nov: 10 posts scheduled in LinkedIn, 17–26 Nov, all at 5:00 AM UK.
 Queue check 17 Nov: 9 posts scheduled, 18–26 Nov, all at 5:00 AM UK; next 7 days covered, nothing added or changed. Company-page repost still not done by the daily task (prompt says do not repost). Company-page repost not done by the daily task (its prompt says "do not repost"); flagged to Phil.
@@ -442,7 +443,7 @@ Extra post 20 Nov (Phil's request, live): Construction Week op-ed "Why villa bud
 
 Do not use (Phil, 14 Nov): sourcing-materials-abroad ("fly around the world" post removed).
 
-Unused topics for later: villa-construction-cost-dubai, how-to-build-a-villa-dubai, owner-site-visits-villa-build, older-villa-mep-renovation, villa-extension-dubai, palm-jumeirah-villa-renovation, nakheel-noc-villa-renovation, emaar-community-villa-renovation, abu-dhabi-villa-permit-tamm, villa-fit-out-dubai, villa-renovation-timeline-dubai, how-to-choose-client-side-project-manager.
+Unused topics for later: villa-construction-cost-dubai, how-to-build-a-villa-dubai, owner-site-visits-villa-build, older-villa-mep-renovation, villa-extension-dubai, palm-jumeirah-villa-renovation, emaar-community-villa-renovation, abu-dhabi-villa-permit-tamm, villa-fit-out-dubai, villa-renovation-timeline-dubai, how-to-choose-client-side-project-manager.
 
 ## Post texts (redrafted 14 Nov, all 15–26 Nov scheduled posts updated in LinkedIn)
 
@@ -1141,3 +1142,24 @@ Contractors and architects: which decision do clients leave latest?
 The full guide: link in the first comment 👇
 
 #DubaiVillas #VillaConstruction #DubaiMunicipality #PlotToKeys #ProjectManagement
+
+### 16 Dec — Nakheel NOC: approvals before the crew (drafted 29 Nov at Phil's request, 27 Nov DM pattern; page 200, every figure checked against it)
+
+Nakheel's rule is plain: no alterations to your villa until its Urban Planning team has issued an NOC. Sign the contractor before that, and you may be paying a crew to wait at the gate.
+
+Even with the NOC and the permit, Nakheel's FAQs say the contractor can't start until the security deposit is paid, the Site Access Permit is in and the PVC fence is up. Every worker needs an access permit too: AED 52.50 each, three to four working days to arrange.
+
+For 21 years I was the builder. We wanted the start date fixed early. If approvals ran late, a crew kept off site became a delay and cost claim. Where it slips:
+
+• Start date tied to signature
+• Access permits left to day one
+• Deposit and fencing excluded from the bid
+• Scope changed after the NOC
+
+The fix: a start date set a fixed number of days after the permit is issued and Nakheel's site requirements are met.
+
+Contractors and consultants: what holds up mobilisation more, the permit or site access?
+
+The full guide: link in the first comment 👇
+
+#Nakheel #PalmJumeirah #VillaRenovation #DubaiVillas #DubaiRealEstate
