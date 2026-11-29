@@ -371,7 +371,7 @@ Changed tonight (file only; LinkedIn NOT edited, no browser):
 | 27 Nov | Fri | Dubai Municipality over-design warning | Full guide: https://eastbridgestrategicpartners.com/insights/dubai-municipality-villa-over-design-warning/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Posted (live 9:00 UAE; link comment in ~9:06 UAE, but a second, bare-link comment from elsewhere landed ~1 min earlier: DUPLICATE, flagged to Phil to delete one; reposted on Eastbridge page ~9:07 UAE, toast seen; 23 impr. at ~6m; https://www.linkedin.com/feed/update/urn:li:activity:7531944902230753280/) |
 | 28 Nov | Sat | Owers House: the cantilever (UK build proof, image post, client-facing) | The project: https://eastbridgestrategicpartners.com/work/owers-house/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Posted (live 9:00 UAE; link comment by Phil, bare link, pinned (in when the daily task ran; task fired late ~21:55 UAE, so no second comment); reposted on Eastbridge page ~22:15 UAE, toast seen; 207 impr. at ~12h, 1 reaction, 14 impr. on the link comment; https://www.linkedin.com/feed/update/urn:li:activity:7532307290926780416/) |
 | 29 Nov | Sun | Refresh, refit or full renovation | Full guide: https://eastbridgestrategicpartners.com/insights/refresh-refit-or-full-villa-renovation/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Posted (live 9:00 UAE with the 28 Nov rewritten text; link comment in ~9:12 UAE as Philip Chapman, the only comment; reposted on Eastbridge page ~9:13 UAE, "Repost successful" toast seen, actor switched back to Philip Chapman; 15 impr. at ~12m, 128 at ~25m; 9:25 UAE backup check confirmed link comment and Eastbridge repost, nothing added; https://www.linkedin.com/feed/update/urn:li:activity:7532669678104645632/) |
-| 30 Nov | Mon | Changing a villa's exterior | Full guide: https://eastbridgestrategicpartners.com/insights/villa-exterior-changes-dubai/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (scheduled in LinkedIn 23 Nov, 5:00 AM UK). Text REWRITTEN in this file 27 Nov nightly review; LinkedIn NOT edited 27, 28 or 29 Nov (no browser): edit before 30 Nov 5:00 AM UK, or the old text posts |
+| 30 Nov | Mon | Changing a villa's exterior | Full guide: https://eastbridgestrategicpartners.com/insights/villa-exterior-changes-dubai/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | **CHECK THE LIVE POST'S FIRST LINE BEFORE COMMENTING (29 Nov, Phil live): if it opens "Dubai Municipality is building an AI system…" (Option A, pasted by Phil), the comment is "How a villa permit works: https://eastbridgestrategicpartners.com/insights/dubai-municipality-villa-building-permit/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily" instead; otherwise use the exterior link in this row.** Queued (scheduled in LinkedIn 23 Nov, 5:00 AM UK). Text REWRITTEN in this file 27 Nov nightly review; LinkedIn NOT edited 27, 28 or 29 Nov (no browser): edit before 30 Nov 5:00 AM UK, or the old text posts |
 | 1 Dec | Tue | Springs, Meadows and Lakes renovation | Full guide: https://eastbridgestrategicpartners.com/insights/springs-meadows-lakes-villa-renovation/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (scheduled in LinkedIn 24 Nov, 5:00 AM UK). Text REWRITTEN in this file 29 Nov nightly review; LinkedIn NOT edited 29 Nov (no browser): edit before 1 Dec 5:00 AM UK, or the old text posts |
 | 2 Dec | Wed | Renovating a villa in Abu Dhabi | Full guide: https://eastbridgestrategicpartners.com/insights/villa-renovation-abu-dhabi/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (scheduled in LinkedIn 25 Nov, 5:00 AM UK). Text REWRITTEN in this file 27 Nov nightly review; LinkedIn NOT edited 27 Nov (no browser): edit before 2 Dec 5:00 AM UK, or the old text posts |
 | 3 Dec | Thu | Extending your villa: the developer's charge | Full guide: https://eastbridgestrategicpartners.com/insights/villa-extension-dubai/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (approved by Phil 25 Nov; scheduled in LinkedIn 25 Nov, 5:00 AM UK, "Post scheduled" seen). Text REWRITTEN in this file 28 Nov nightly review; LinkedIn NOT edited 28 Nov (no browser): edit before 3 Dec 5:00 AM UK, or the old text posts |
@@ -773,7 +773,33 @@ The full guide: link in the first comment 👇
 
 (Earlier versions: 28 Nov ~22:40 first pass "Painting a Dubai villa no longer needs a maintenance permit: Dubai Municipality said so in 2023…"; second pass adds the money line "you can end up paying twice" (backed by the page's half-way-house section), "pass inspection", 160 words. 22 Nov LinkedIn text "Does your villa need a refresh, a refit or a full renovation? The house usually decides, not the brief."; 26 Nov file rewrite "AED 120 per sq ft, or AED 450 and up?…". Why changed (Phil, 28 Nov: "today did terrible compared to Friday"): 28 Nov Owers House (cost-warning hook, no authority) 207 impr. at ~12h vs 27 Nov DM post 52,010. So the lead is now a named authority + its 2023 rule, then a developer rule (Emaar Arabian Ranches NOC), then "you may be wrong / budgets run away", builder bullets, technical either/or for contractors and MEP engineers, #DubaiMunicipality as lead tag. 144 words; page 200, every fact on the page.)
 
-### 30 Nov — changing a villa's exterior (REWRITTEN AGAIN 29 Nov ~22:15 UAE at Phil's request, to match the 27 Nov DM post line by line; LinkedIn NOT edited from here (no browser): Phil to paste it, still holds the 23 Nov text)
+### 30 Nov — OPTION A (Phil live 29 Nov ~22:30 UAE, "I want a winning post"): Dubai Municipality's AI permit check (NEW topic; LinkedIn NOT edited from here (no browser): Phil to paste it over the 30 Nov scheduled post)
+Dubai Municipality is building an AI system to check villa permit applications against the Dubai Building Code. Submit a half-finished design, and it will simply say no faster.
+
+Announced in August 2026: a 26-week rollout in three stages, with a pilot among selected consultancy firms before it reaches villa applications. It is a project being implemented, not a live service yet.
+
+For 21 years I was the builder. Permits were rarely slow because of the authority. Why they slip:
+
+• Drawings submitted unfinished
+• Design changes after submission
+• Owner decisions that arrive late
+• Contractor appointed too late
+
+One guide puts a clean application at around three working days. The whole approvals stage usually runs 2–3 months. The difference is mostly rework, and no AI fixes that.
+
+The fix is before submission: finish the design, sign it off in writing, then apply.
+
+Engineers and architects: will an AI check against the code mean faster permits, or just faster rejections?
+
+How a villa permit works: link in the first comment 👇
+
+#DubaiMunicipality #DubaiBuildingCode #AI #DubaiVillas #VillaConstruction
+
+Comment link for Option A: How a villa permit works: https://eastbridgestrategicpartners.com/insights/dubai-municipality-villa-building-permit/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily
+
+(Why: the 53,386 post was regulator NEWS that touches professionals' own work, not just a rule. Searched all 48 insight pages for the nearest thing: DM's August 2026 AI permit system is recent, names the same authority and the same Building Code, and gives engineers and architects something to argue about. ~155 words; page 200, every fact on the page. If Phil uses it, the exterior post below moves to a later free date.)
+
+### 30 Nov — OPTION B (currently scheduled topic): changing a villa's exterior (REWRITTEN AGAIN 29 Nov ~22:15 UAE at Phil's request, to match the 27 Nov DM post line by line; LinkedIn NOT edited from here (no browser): Phil to paste it, still holds the 23 Nov text)
 Emaar's rules say external changes that alter an Arabian Ranches villa's look are not permitted. A façade designed before anyone asks usually comes back, and the owner pays for the redesign.
 
 Emaar says the same for Emirates Living. Nakheel allows changes only where they don't affect the external façade and structure.
