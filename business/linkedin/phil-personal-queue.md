@@ -287,6 +287,41 @@ Changed tonight (file only; LinkedIn NOT edited, no browser):
 - **LinkedIn still holds the old 30 Nov, 2 Dec and 3 Dec texts** (all three rewrites are in this file). Edit before each date's 5:00 AM UK, or the old texts post (not bad, just the older pattern).
 - Rules unchanged (no new evidence).
 
+## Analytics snapshot (29 Nov 2026, Sun ~9:20 UAE — weekly review, live LinkedIn data)
+
+Impressions from the activity page; reached and the rest from "View analytics".
+
+| Posted | Topic | Impr. | Note |
+|---|---|---|---|
+| 15 Nov | Plot checks | 498 | |
+| 16 Nov | Renovation mistakes | 160 | |
+| 17 Nov | Renovate or rebuild | 214 | |
+| 18 Nov | Building from the UK | 177 | |
+| 19 Nov | Calculator embed | 9,696 | boosted, excluded |
+| 20 Nov | Defects liability period | 126 | |
+| 20 Nov | Construction Week op-ed | 214 | link in body, second post that day |
+| 21 Nov | Kitchen & bathroom costs | 445 | |
+| 22 Nov | Three bids: take the lowest? | 251 | |
+| 23 Nov | Owner's rep vs PM vs consultant | 171 | |
+| 24 Nov | Which authority approves your villa | 1,752 | organic (boost never ran) |
+| 25 Nov | Contracts: variations and delays | 206 | |
+| 26 Nov | Villa owner checklist | **95** (worst) | account restricted that morning |
+| 27 Nov | DM over-design warning | **53,381** (best) | not boosted |
+| 28 Nov | Owers House cantilever (image) | 280 | |
+| 29 Nov | Refresh, refit or full renovation | 15 at ~12m | |
+
+Best, 27 Nov DM over-design: 53,386 impr., 38,561 members reached, 99% out of network, 57 reactions / 18 comments / 3 reposts / 9 saves / 2 sends, 128 profile viewers, **44 followers gained**, 3 Premium-button clicks; Senior 34%, Construction 27%, 10,001+ employees 15%, top location Dubai 6%, Project Manager 5%.
+Worst, 26 Nov checklist: 95 impr., 39 reached, 58% in network, 0 reactions / 1 comment (the link) / 1 repost, 0 profile viewers, 0 followers; Construction 33%; no location shown.
+Test post, 28 Nov Owers House (image + UK proof, no authority in line 1): 282 impr., 145 reached, 51% out of network, 2 reactions / 1 comment / 1 repost, 1 profile viewer, 0 followers; Senior 37%, Construction 30%, Project Manager 8%, Dubai 6%.
+
+vs 14 Nov baseline (~174 avg per first-comment post, 4 reactions across 9 posts): unboosted first-comment posts 15–28 Nov (12 posts) average ~365 without the DM post (+110%), median ~214 with it; 73 reactions across 13 posts (16 without the DM post). Followers 647 (433 on 22 Nov).
+
+Takeaways (29 Nov):
+1. The 27 Nov rule now has a clean third data point: Owers House (strong image, Grand Designs/RIBA, but no named authority) reached 282, in line with ordinary posts; the two authority-led posts reached 1,752 and 53,381. Keep the named authority/regulator in line 1 for every post.
+2. UK-proof posts reach professionals but gain no followers and no Dubai share. 6 Dec "Three Cornish houses" is the same type: suggest Phil swaps it for an authority-led topic (e.g. nakheel-noc-villa-renovation or abu-dhabi-villa-permit-tamm) or rewrites its first line around a Dubai approval.
+3. **LinkedIn still holds the older texts for 30 Nov ("Planning a new façade…"), 2 Dec and 3 Dec**; the DM-pattern rewrites are only in this file. Not edited by the daily task (outside its steps). 30 Nov posts at 5:00 AM UK tomorrow.
+4. Checklist/download posts: no more unless Phil asks (26 Nov 95, already ruled).
+
 ## Schedule
 
 > Tracking (14 Nov): queued links now carry `?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily`. Post the link exactly as written. The LinkedIn app often strips the referrer, so without this Google Analytics files these visits under "direct" and we cannot see what LinkedIn brings. Use the same tag on any new link added to this queue.
@@ -309,7 +344,7 @@ Changed tonight (file only; LinkedIn NOT edited, no browser):
 | 26 Nov | Thu | Villa owner checklist | Free download: https://eastbridgestrategicpartners.com/guides/villa-owner-checklist/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Scheduled for 9:00 UAE (not verified). Daily task ~9:05 UAE could NOT add the link comment or the Eastbridge repost: Browser 1 was signed out of LinkedIn and stopped at a reCAPTCHA security check; Browser 2 is signed in to a different, empty "Philip Chapman" account (philip-chapman-9a9258449, 0 followers). Phil to sign in and add both by hand. Link comment added by Phil ~5h. Eastbridge repost done 27 Nov ~9:10 UAE (catch-up, toast seen; https://www.linkedin.com/feed/update/urn:li:activity:7531582526260256769/) |
 | 27 Nov | Fri | Dubai Municipality over-design warning | Full guide: https://eastbridgestrategicpartners.com/insights/dubai-municipality-villa-over-design-warning/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Posted (live 9:00 UAE; link comment in ~9:06 UAE, but a second, bare-link comment from elsewhere landed ~1 min earlier: DUPLICATE, flagged to Phil to delete one; reposted on Eastbridge page ~9:07 UAE, toast seen; 23 impr. at ~6m; https://www.linkedin.com/feed/update/urn:li:activity:7531944902230753280/) |
 | 28 Nov | Sat | Owers House: the cantilever (UK build proof, image post, client-facing) | The project: https://eastbridgestrategicpartners.com/work/owers-house/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Posted (live 9:00 UAE; link comment by Phil, bare link, pinned (in when the daily task ran; task fired late ~21:55 UAE, so no second comment); reposted on Eastbridge page ~22:15 UAE, toast seen; 207 impr. at ~12h, 1 reaction, 14 impr. on the link comment; https://www.linkedin.com/feed/update/urn:li:activity:7532307290926780416/) |
-| 29 Nov | Sun | Refresh, refit or full renovation | Full guide: https://eastbridgestrategicpartners.com/insights/refresh-refit-or-full-villa-renovation/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (scheduled 22 Nov, 5:00 AM UK; text REWRITTEN 28 Nov (two passes, final ~23:10 UAE) at Phil's request to the DM pattern and EDITED in LinkedIn; backup link-comment/repost check scheduled 29 Nov 9:25 UAE in case the 9:04 task fails again, "Post schedule updated" seen, Scheduled list shows new text at 29 Nov 5:00 AM) |
+| 29 Nov | Sun | Refresh, refit or full renovation | Full guide: https://eastbridgestrategicpartners.com/insights/refresh-refit-or-full-villa-renovation/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Posted (live 9:00 UAE with the 28 Nov rewritten text; link comment in ~9:12 UAE as Philip Chapman, the only comment; reposted on Eastbridge page ~9:13 UAE, "Repost successful" toast seen, actor switched back to Philip Chapman; 15 impr. at ~12m; https://www.linkedin.com/feed/update/urn:li:activity:7532669678104645632/) |
 | 30 Nov | Mon | Changing a villa's exterior | Full guide: https://eastbridgestrategicpartners.com/insights/villa-exterior-changes-dubai/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (scheduled in LinkedIn 23 Nov, 5:00 AM UK). Text REWRITTEN in this file 27 Nov nightly review; LinkedIn NOT edited 27 Nov (no browser): edit before 30 Nov 5:00 AM UK, or the old text posts |
 | 1 Dec | Tue | Springs, Meadows and Lakes renovation | Full guide: https://eastbridgestrategicpartners.com/insights/springs-meadows-lakes-villa-renovation/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (scheduled in LinkedIn 24 Nov, 5:00 AM UK) |
 | 2 Dec | Wed | Renovating a villa in Abu Dhabi | Full guide: https://eastbridgestrategicpartners.com/insights/villa-renovation-abu-dhabi/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (scheduled in LinkedIn 25 Nov, 5:00 AM UK). Text REWRITTEN in this file 27 Nov nightly review; LinkedIn NOT edited 27 Nov (no browser): edit before 2 Dec 5:00 AM UK, or the old text posts |
@@ -350,6 +385,8 @@ Queue check 26 Nov (~9:05 UAE): NOT DONE. LinkedIn unreachable as Phil: Browser 
 Queue check 27 Nov (~9:05 UAE, on time; Browser 2 fddc85a8… now signed in as the right Philip Chapman, 525 followers): today's post live at 9:00; no comments at ~5 min, then two link comments appeared within a minute: a bare link (not from this task) and this task's "Full guide: …". Duplicate flagged to Phil (not deleted). Reposted today's post on the Eastbridge page (toast seen) and caught up 26 Nov (missing; 24 and 25 Nov already on the page). Actor switched back to Philip Chapman after each. Scheduled tab: 17 posts, one a day 28 Nov to 14 Dec, all 5:00 AM UK; nothing added or changed. **29 Nov text in LinkedIn is still the OLD 22 Nov version** ("Does your villa need a refresh, a refit or a full renovation?…"); not edited by the daily task (outside its steps): edit before 29 Nov 5:00 AM UK or the old text posts. Impressions ~9:06 UAE: 27 Nov 23 (~6m), 26 Nov 33.
 
 Queue check 28 Nov (task fired ~21:55 UAE, late): today's Owers House post live at 9:00; Phil's link comment already in and pinned, so none added. Browser 1 (fddc85a8…, signed in as Philip Chapman, 642 followers) dropped out for ~10 min mid-run; Browser 2 (78b31cb7…) checked read-only and is still the empty "Philip Chapman" account (0 connections), nothing done there. Reposted today's post on the Eastbridge page (~22:15 UAE, "Repost successful" toast seen, repost count 1), actor switched back to Philip Chapman; 25, 26 and 27 Nov confirmed on the page's published list. Scheduled tab: 17 posts, one a day 29 Nov to 15 Dec, the next 7 days (29 Nov–5 Dec) all 5:00 AM UK; nothing added or changed. 29 Nov still holds the old 22 Nov text (Phil's call); 30 Nov and 2 Dec still hold their older texts in LinkedIn. Impressions ~21:55 UAE: 28 Nov 207 (~12h), 27 Nov DM 52,010 (57 reactions, 18 comments, 3 reposts), 26 Nov 92, 25 Nov 204, 24 Nov 1,738, 23 Nov 164, 22 Nov 244, 21 Nov 440. Profile: 369 profile viewers, 55,592 post impressions (dashboard).
+
+Queue check 29 Nov (~9:04 UAE, on time; Browser 2 fddc85a8…, signed in as Philip Chapman, 647 followers): today's post live at 9:00 with the rewritten text; no comments at ~4 min, link comment added ~9:12 UAE (only comment); reposted on the Eastbridge page (toast seen), actor switched back; 26, 27 and 28 Nov confirmed on the page's published list. Scheduled tab: 16 posts, one a day 30 Nov to 15 Dec, all 5:00 AM UK; next 7 days (30 Nov–6 Dec) covered, nothing added or changed. Weekly analytics block added above. Profile: 375 profile viewers, 56,628 post impressions (dashboard).
 
 28 Nov (~22:40 UAE, Phil live): "today did terrible compared to Friday" → 28 Nov Owers House image post 207 impr. at ~12h (1 reaction) vs 27 Nov DM post 52,010. Third data point for the 27 Nov rule: a cost-warning/proof hook without a named authority or regulator does not travel, even with a strong image and Grand Designs/RIBA credentials. 29 Nov rewritten to the DM pattern and edited in LinkedIn (Phil's go-ahead lifts his 27 Nov hold on 29 Nov). Note for Phil: 30 Nov and 2 Dec rewrites (already DM pattern in this file) are still NOT in LinkedIn; 6 Dec "Three Cornish houses" is another UK-proof post like 28 Nov.
 
