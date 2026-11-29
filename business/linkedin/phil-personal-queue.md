@@ -36,21 +36,9 @@ Link goes in the **first comment**, added by the scheduled task at ~9:04 am UAE.
 
 Link-in-body posts 5–10 Nov reached 72–194 impressions; first first-comment post (11 Nov D&B) 270; snagging checklist 22 at 6h. Decision hooks win, don't double-post.
 
-## Analytics snapshot (14 Nov 2026, ~17:00 UAE)
+## Analytics snapshot (14 Nov 2026), condensed 29 Nov
 
-| Posted | Topic | Link | Impr. | Reached | Out-of-network | Reactions/comments |
-|---|---|---|---|---|---|---|
-| 5 Nov | Island E worked example | in body | 144 | 39 | 31% | 0/0 |
-| 6 Nov | What a builder knows | in body (card) | 106 | 14 | 8% | 0/0 |
-| 9 Nov | Calculator launch | in body (card) | 91 | 29 | 37% | 0/0 |
-| 9 Nov | Quay House (same day) | in body | 75 | 18 | 20% | 0/0 |
-| 10 Nov | PM fees | in body (card) | 205 | 115 | 74% | 0/0 |
-| 11 Nov | Design & build vs architect | first comment | 326 | 172 | 68% | 1/1 |
-| 12 Nov | Snagging checklist | first comment | 49 | 11 | 6% | 0/1 |
-| 13 Nov | Stalled build | first comment | 235 | 139 | 78% | 2/4 (incl. real reply from David Thurin) |
-| 14 Nov | How long to build (8h) | first comment | 86 | 32 | 33% | 1/1 |
-
-Takeaways (14 Nov): problem/decision hooks (stalled build, D&B vs architect, PM fees) reach 115–172 members, mostly out of network, top industry construction/architecture; "free download"/announcement-style posts stay in-network (11–29 reached). Engagement is still very low and no followers gained per post: end posts with a question to invite comments.
+First-comment posts 11–14 Nov: D&B 326, stalled build 235, how long 86, snagging 49; decision/problem hooks reached 115–172 members mostly out of network, download/announcement posts stayed in network (11–29 reached); engagement near zero, so end posts with a question.
 
 ## Analytics snapshot (15 Nov 2026, Sun ~09:30 UAE — weekly review)
 
@@ -322,6 +310,44 @@ Takeaways (29 Nov):
 3. **LinkedIn still holds the older texts for 30 Nov ("Planning a new façade…"), 2 Dec and 3 Dec**; the DM-pattern rewrites are only in this file. Not edited by the daily task (outside its steps). 30 Nov posts at 5:00 AM UK tomorrow.
 4. Checklist/download posts: no more unless Phil asks (26 Nov 95, already ruled).
 
+## Nightly review 29 Nov 2026 (~22:00 UAE, automated; NO live LinkedIn data)
+
+Claude in Chrome was not reachable from this cloud run (no claude-in-chrome or enable tool after 4 tries, ~21:50–21:59 UAE), so nothing was read or edited in LinkedIn. Personal-post figures are the latest in this file (29 Nov weekly snapshot, ~9:20 UAE). "Eastbridge page" = Windsor linkedin_organic, account 146962089, last 14 days, pulled ~21:50 UAE; Windsor's data ends 27 Nov and it does not report the page's reposts of Phil's posts, only page totals and the page's own posts.
+
+| Posted | Topic | Impr. | Reached | Out-of-network | React. | Comments | Link comment | Eastbridge page (day total) |
+|---|---|---|---|---|---|---|---|---|
+| 29 Nov | Refresh, refit or full renovation (DM 2023 rule + Emaar NOC) | 128 at ~25m (no later data) | – | – | – | – | ~12 min | – (Windsor ends 27 Nov) |
+| 28 Nov | Owers House cantilever (image, no authority) | 282 | 145 | 51% | 2 | 1 | Phil, early | – |
+| 27 Nov | DM over-design warning | 53,386 | 38,561 | 99% | 57 | 18 | ~6 min | 9 |
+| 26 Nov | Villa owner checklist (account restricted) | 95 | 39 | 42% | 0 | 1 (link) | ~5h | 0 |
+| 25 Nov | Contracts: variations and delays | 206 | 99 | 51% | 1 | 1 | ~7 min | 19 |
+| 24 Nov | Which authority approves your villa | 1,752 | 790+ | 91% | 3 | 5 | ~55 min | 32 |
+| 23 Nov | Owner's rep vs PM vs consultant | 171 | 80 | 60% | 0 | 1 | ~75 min | 0 |
+| 22 Nov | Three bids: take the lowest? | 251 | 108 | 50% | 1 | 4 | ~8 min | 1 |
+| 21 Nov | Kitchen & bathroom costs | 445 | 216 | 67% | 2 | 4 | ~60 min | 10 |
+| 20 Nov | Defects liability period | 126 | 40 | 36% | 0 | 1 | ~10 min | 47 (incl. op-ed page post 43) |
+| 19 Nov | Calculator embed (boosted, excluded) | 9,696 | – | – | 49 | 3 | ~7 min | 27 |
+| 18 Nov | Building from the UK | 177 | 66 | 42% | 1 | 1 | ~8 min | 6 |
+| 17 Nov | Renovate or rebuild | 214 | 83 | 40% | 1 | 1 | ~3 min | 9 |
+| 16 Nov | Renovation mistakes | 160 | 57 | 31% | 1 | 1 | ~47 min | 7 |
+
+Organic average 16–28 Nov (12 posts, boosted excluded): ~4,772 with the DM post, ~353 without it (11 posts); median ~210. Eastbridge page: 0–47 impressions a day, 12 organic followers gained 16–27 Nov; its 6 own posts in the window reached 12–43 each.
+
+Takeaways:
+1. Tonight has no new 24h figure for 29 Nov (only 128 at ~25m, which is faster than 28 Nov's early pace). It is the fourth authority-led post (DM 2023 painting rule): read its 24h reach in the next run with Chrome. If it lands well above the ~353 organic average, the 27 Nov rule has three supporting posts.
+2. The 27 Nov rule (flat authority statement in line 1) still rests on 24 Nov (1,752) and 27 Nov (53,386), with 28 Nov (282, no authority) as the counter-example. Applied tonight to the three queued posts that still opened with a question or a non-authority line: 1, 4 and 5 Dec.
+3. Link-timing test: no new data. Best two posts had links at ~6 min and ~55 min, so timing still looks secondary to the first line.
+4. Eastbridge page remains a weak second signal (single- and double-digit impressions); all real reach comes from Phil's profile.
+
+Changed tonight (file only; LinkedIn NOT edited, no browser):
+- 30 Nov (tomorrow): already rewritten 27 Nov to the DM pattern; re-checked against the page (200, facts match), not changed. **LinkedIn still holds the old 23 Nov text ("Planning a new façade for your Dubai villa?…"), which posts at 5:00 AM UK unless Phil edits it.**
+- 1 Dec rewritten: "Renovating in The Springs, The Meadows or The Lakes? One rulebook covers all three." → "Emaar requires a home modification NOC before any alteration in The Springs, The Meadows and The Lakes. Price your house from the one next door, and you may be pricing the wrong job." (exterior rule left out because 30 Nov leads with it).
+- 4 Dec rewritten: "Before you sign a villa contract in Dubai, list what your drawings don't say…" → "Dubai Municipality publishes guidance contract forms for private villas, and its BPS app, relaunched in 2024, lists registered contractors…".
+- 5 Dec rewritten: "Buying an older villa in Dubai? Once Form F is signed…" → "Form F is the Dubai Land Department's memorandum of understanding between buyer and seller. Survey an older villa after you sign it, and the deposit is already down."
+- 2 and 3 Dec were rewritten 27/28 Nov and are fine in the file. **LinkedIn still holds the older texts for 30 Nov, 1, 2, 3, 4 and 5 Dec.**
+- 6 Dec (UK proof, like 28 Nov) still worth swapping for an authority-led topic; outside tonight's 2–6 day window, left for Phil.
+- Rules unchanged (no new evidence).
+
 ## Schedule
 
 > Tracking (14 Nov): queued links now carry `?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily`. Post the link exactly as written. The LinkedIn app often strips the referrer, so without this Google Analytics files these visits under "direct" and we cannot see what LinkedIn brings. Use the same tag on any new link added to this queue.
@@ -345,12 +371,12 @@ Takeaways (29 Nov):
 | 27 Nov | Fri | Dubai Municipality over-design warning | Full guide: https://eastbridgestrategicpartners.com/insights/dubai-municipality-villa-over-design-warning/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Posted (live 9:00 UAE; link comment in ~9:06 UAE, but a second, bare-link comment from elsewhere landed ~1 min earlier: DUPLICATE, flagged to Phil to delete one; reposted on Eastbridge page ~9:07 UAE, toast seen; 23 impr. at ~6m; https://www.linkedin.com/feed/update/urn:li:activity:7531944902230753280/) |
 | 28 Nov | Sat | Owers House: the cantilever (UK build proof, image post, client-facing) | The project: https://eastbridgestrategicpartners.com/work/owers-house/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Posted (live 9:00 UAE; link comment by Phil, bare link, pinned (in when the daily task ran; task fired late ~21:55 UAE, so no second comment); reposted on Eastbridge page ~22:15 UAE, toast seen; 207 impr. at ~12h, 1 reaction, 14 impr. on the link comment; https://www.linkedin.com/feed/update/urn:li:activity:7532307290926780416/) |
 | 29 Nov | Sun | Refresh, refit or full renovation | Full guide: https://eastbridgestrategicpartners.com/insights/refresh-refit-or-full-villa-renovation/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Posted (live 9:00 UAE with the 28 Nov rewritten text; link comment in ~9:12 UAE as Philip Chapman, the only comment; reposted on Eastbridge page ~9:13 UAE, "Repost successful" toast seen, actor switched back to Philip Chapman; 15 impr. at ~12m, 128 at ~25m; 9:25 UAE backup check confirmed link comment and Eastbridge repost, nothing added; https://www.linkedin.com/feed/update/urn:li:activity:7532669678104645632/) |
-| 30 Nov | Mon | Changing a villa's exterior | Full guide: https://eastbridgestrategicpartners.com/insights/villa-exterior-changes-dubai/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (scheduled in LinkedIn 23 Nov, 5:00 AM UK). Text REWRITTEN in this file 27 Nov nightly review; LinkedIn NOT edited 27 Nov (no browser): edit before 30 Nov 5:00 AM UK, or the old text posts |
-| 1 Dec | Tue | Springs, Meadows and Lakes renovation | Full guide: https://eastbridgestrategicpartners.com/insights/springs-meadows-lakes-villa-renovation/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (scheduled in LinkedIn 24 Nov, 5:00 AM UK) |
+| 30 Nov | Mon | Changing a villa's exterior | Full guide: https://eastbridgestrategicpartners.com/insights/villa-exterior-changes-dubai/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (scheduled in LinkedIn 23 Nov, 5:00 AM UK). Text REWRITTEN in this file 27 Nov nightly review; LinkedIn NOT edited 27, 28 or 29 Nov (no browser): edit before 30 Nov 5:00 AM UK, or the old text posts |
+| 1 Dec | Tue | Springs, Meadows and Lakes renovation | Full guide: https://eastbridgestrategicpartners.com/insights/springs-meadows-lakes-villa-renovation/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (scheduled in LinkedIn 24 Nov, 5:00 AM UK). Text REWRITTEN in this file 29 Nov nightly review; LinkedIn NOT edited 29 Nov (no browser): edit before 1 Dec 5:00 AM UK, or the old text posts |
 | 2 Dec | Wed | Renovating a villa in Abu Dhabi | Full guide: https://eastbridgestrategicpartners.com/insights/villa-renovation-abu-dhabi/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (scheduled in LinkedIn 25 Nov, 5:00 AM UK). Text REWRITTEN in this file 27 Nov nightly review; LinkedIn NOT edited 27 Nov (no browser): edit before 2 Dec 5:00 AM UK, or the old text posts |
 | 3 Dec | Thu | Extending your villa: the developer's charge | Full guide: https://eastbridgestrategicpartners.com/insights/villa-extension-dubai/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (approved by Phil 25 Nov; scheduled in LinkedIn 25 Nov, 5:00 AM UK, "Post scheduled" seen). Text REWRITTEN in this file 28 Nov nightly review; LinkedIn NOT edited 28 Nov (no browser): edit before 3 Dec 5:00 AM UK, or the old text posts |
-| 4 Dec | Fri | What your drawings don't say (quote review) | Full guide: https://eastbridgestrategicpartners.com/insights/contractor-quote-review-villa-dubai/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (approved by Phil 25 Nov; scheduled in LinkedIn 25 Nov, 5:00 AM UK, "Post scheduled" seen) |
-| 5 Dec | Sat | Survey before Form F (older villa) | Full guide: https://eastbridgestrategicpartners.com/insights/survey-older-villa-before-buying-dubai/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (approved by Phil 25 Nov; scheduled in LinkedIn 25 Nov, 5:00 AM UK, "Post scheduled" seen) |
+| 4 Dec | Fri | What your drawings don't say (quote review) | Full guide: https://eastbridgestrategicpartners.com/insights/contractor-quote-review-villa-dubai/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (approved by Phil 25 Nov; scheduled in LinkedIn 25 Nov, 5:00 AM UK, "Post scheduled" seen). Text REWRITTEN in this file 29 Nov nightly review; LinkedIn NOT edited 29 Nov (no browser): edit before 4 Dec 5:00 AM UK, or the old text posts |
+| 5 Dec | Sat | Survey before Form F (older villa) | Full guide: https://eastbridgestrategicpartners.com/insights/survey-older-villa-before-buying-dubai/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (approved by Phil 25 Nov; scheduled in LinkedIn 25 Nov, 5:00 AM UK, "Post scheduled" seen). Text REWRITTEN in this file 29 Nov nightly review; LinkedIn NOT edited 29 Nov (no browser): edit before 5 Dec 5:00 AM UK, or the old text posts |
 | 6 Dec | Sun | Three Cornish houses, filmed (UK build proof) | The films: https://eastbridgestrategicpartners.com/work/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (approved by Phil 25 Nov; scheduled in LinkedIn 25 Nov, 5:00 AM UK, "Post scheduled" seen) |
 | 7 Dec | Mon | Living in your villa during the works | Full guide: https://eastbridgestrategicpartners.com/insights/living-in-villa-during-renovation-dubai/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (approved by Phil 25 Nov; scheduled in LinkedIn 25 Nov, 5:00 AM UK, "Post scheduled" seen) |
 | 8 Dec | Tue | Villas built before 2014: the services | Full guide: https://eastbridgestrategicpartners.com/insights/older-villa-mep-renovation/?utm_source=linkedin&utm_medium=social&utm_campaign=phil-daily | Queued (approved by Phil 25 Nov; scheduled in LinkedIn 25 Nov, 5:00 AM UK, "Post scheduled" seen) |
@@ -769,25 +795,27 @@ What each developer allows: link in the first comment 👇
 
 (Old LinkedIn text, 23 Nov, first line: "Planning a new façade for your Dubai villa? Check whether you're allowed to change it at all." Closing question "Architects and owners: which is harder to get approved, a new façade or a garden structure?". Same link and label.)
 
-### 1 Dec — Springs, Meadows and Lakes
-Renovating in The Springs, The Meadows or The Lakes? One rulebook covers all three.
+### 1 Dec — Springs, Meadows and Lakes (REWRITTEN 29 Nov nightly review to the 27 Nov DM pattern; LinkedIn NOT edited, still holds the 24 Nov text)
+Emaar requires a home modification NOC before any alteration in The Springs, The Meadows and The Lakes. Price your house from the one next door, and you may be pricing the wrong job.
 
-They're Emaar communities in Emirates Living. Any alteration needs Emaar's approval, and changes to the exterior are not permitted. So the value is made inside, in the garden within the rules, and in renewing what has aged.
+That's Emaar Community Management's Emirates Living guidance. The Meadows launched in 2004, and many houses still have original services, roofs and wet areas.
 
-What I'd plan for:
+For 21 years I was the builder. On repeated house types, contractors often price from the last job nearby. Before you commit:
 
-• Springs townhouses: shared walls change structure, noise, waterproofing and access
-• Meadows and Lakes villas: survey the services, roofs and wet areas before design
-• Gardens: pools, pergolas and shade structures need Emaar's approval too
-• Contractors need their own community entry permits
+• Party walls: structural engineer first
+• Roof junctions with next door
+• Survey AC, wiring and drains
+• Garden structures need the NOC too
 
-And don't let anyone price your house from the one next door.
+Open up a little before you price a lot.
 
-Contractors and owners in Emirates Living: what holds a renovation up more, Emaar's approval or the entry permits?
+Contractors and engineers: on a Springs townhouse, what causes more trouble, the party wall or the roof junction?
 
 The full guide: link in the first comment 👇
 
-#DubaiVillas #TheSprings #TheMeadows #VillaRenovation #Emaar
+#Emaar #TheSprings #TheMeadows #VillaRenovation #DubaiVillas
+
+(Old LinkedIn text, 24 Nov, first line: "Renovating in The Springs, The Meadows or The Lakes? One rulebook covers all three." Closing question "Contractors and owners in Emirates Living: what holds a renovation up more, Emaar's approval or the entry permits?". Why changed: opened with a question, not a flat authority statement; long bullets; lead tag not the authority. Exterior rule left out because 30 Nov already leads with it. ~125 words; page 200, every fact on the page.)
 
 ### 2 Dec — renovating in Abu Dhabi (REWRITTEN 27 Nov nightly review to the 27 Nov DM pattern; LinkedIn NOT edited, still holds the 25 Nov text)
 Since August 2025, contractors in Abu Dhabi can get approval directly for minor villa works. That makes the owner's own checks more important, not less.
@@ -833,46 +861,49 @@ The full guide: link in the first comment 👇
 
 (Old LinkedIn text, 25 Nov, first line: "Extending your villa in Dubai? The developer may charge you before the contractor does." Closing question "Which takes longer in your experience: the developer's NOC or the building permit?". Same link and label.)
 
-### 4 Dec — What your drawings don't say (quote review) (drafted and approved 25 Nov)
-Before you sign a villa contract in Dubai, list what your drawings don't say. The contractor already has.
+### 4 Dec — What your drawings don't say (quote review) (approved 25 Nov; REWRITTEN 29 Nov nightly review to the 27 Nov DM pattern; LinkedIn NOT edited, still holds the 25 Nov text)
+Dubai Municipality publishes guidance contract forms for private villas, and its BPS app, relaunched in 2024, lists registered contractors. Sign a quote without checking it, and the real price may only show at the first variation.
 
-For 21 years I priced quotes as the builder. The first thing we did with any tender set was list the gaps. Those lines decided whether a job made money.
+Most villa bids aren't like-for-like. Often one contractor priced from an earlier drawing revision.
 
-When I review a quote for an owner, I check:
+For 21 years I priced quotes as the builder. The first thing we did with any tender set was list the gaps. Before you sign, check:
+
 • Same drawing revision for every bidder
 • Provisional and PC sums
 • Exclusions priced back in
 • Payments tied to progress
-• Registration on Dubai Municipality's BPS app
 
-None of it is about catching anyone out. It's about knowing the real number before you commit, not after the first variation.
+None of it is about catching anyone out. It's about knowing the real number before you commit.
 
 Contractors and QSs: which causes more arguments later, provisional sums or exclusions?
 
 The full guide: link in the first comment 👇
 
-#DubaiVillas #VillaConstruction #DubaiMunicipality #Tendering #ProjectManagement
+#DubaiMunicipality #DubaiVillas #VillaConstruction #Tendering #ProjectManagement
 
-### 5 Dec — Survey before Form F (older villa) (drafted and approved 25 Nov)
-Buying an older villa in Dubai? Once Form F is signed, walking away usually has a cost. Survey before, not after.
+(Old LinkedIn text, 25 Nov, first line: "Before you sign a villa contract in Dubai, list what your drawings don't say. The contractor already has." Why changed: no authority in line 1 (the 28 Nov Owers House result, 282 impr., says that matters). Lead tag now #DubaiMunicipality. ~130 words; page 200, every fact on the page.)
 
-Listing photos show fresh paint. They don't show the AC, the roof or the drains.
+### 5 Dec — Survey before Form F (older villa) (approved 25 Nov; REWRITTEN 29 Nov nightly review to the 27 Nov DM pattern; LinkedIn NOT edited, still holds the 25 Nov text)
+Form F is the Dubai Land Department's memorandum of understanding between buyer and seller. Survey an older villa after you sign it, and the deposit is already down.
 
-Before you book a survey, ask the seller for:
-• The villa's age and major works
+In one published case, a villa with an older pool needed new drawings and approvals from Dubai Municipality and the developer before the NOC for sale and transfer could be issued.
+
+For 21 years I was the builder. Listing photos show fresh paint, not the AC, the roof or the drains. Before you sign, ask the seller for:
+
+• Major works and dates
 • AC servicing records
 • Recent DEWA bills
 • Approvals for every extension or pool
 
-A high DEWA bill for the size of house can point to a tired AC system, poor insulation or a hidden leak.
-
 Gulf News has described an inspection contingency clause that lets the deal fall away if major issues can't be agreed. Ask a UAE lawyer and your agent how to word it.
 
-Agents and buyers: how often do you see a survey done before Form F?
+Agents and conveyancers: in your experience, is a survey written into Form F common or rare?
 
 The full guide: link in the first comment 👇
 
-#DubaiRealEstate #DubaiVillas #DLD #PropertyBuying #VillaRenovation
+#DLD #DubaiRealEstate #DubaiVillas #PropertyBuying #VillaRenovation
+
+(Old LinkedIn text, 25 Nov, first line: "Buying an older villa in Dubai? Once Form F is signed, walking away usually has a cost. Survey before, not after." Why changed: question opener; now a flat statement naming the DLD, an authority case (DM + developer approvals) as the source line, two-way professional question, #DLD as lead tag. ~140 words; page 200, every fact on the page.)
 
 ### 6 Dec — Three Cornish houses, filmed (UK build proof) (drafted and approved 25 Nov)
 Before Dubai, I spent 21 years building one-off houses in Cornwall. Three of them were filmed.
