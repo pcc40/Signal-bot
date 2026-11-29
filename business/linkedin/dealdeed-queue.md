@@ -33,22 +33,6 @@ RESUMED (Phil, live, 28 Nov ~22:00 UAE): "lets start it again from tommorow". Th
 28 Nov ~19:30 UTC: all three posts below SCHEDULED in LinkedIn (deviceId fddc85a8, "Browser 1"), card first, 5:00 AM GMT; scheduled list confirmed Sun 29, Mon 30, Tue 1 Dec, one each, with images. First comments still to add once each post is live.
 NOTE 28 Nov: admin view still shows the banner "Only page admins can see this page. It's been removed because it goes against our Professional Community Policies." and 0 followers. Posting resumed on Phil's instruction regardless.
 
-### Sun 29 Nov 2026, 09:00 UAE — Opportunity: ready now or a bigger plot in 2028? Al Furjan vs Athlon (card: cards/2026-11-29-ready-vs-handover.png)
-Keys this year, or a bigger plot in 2028? Two three-bedroom townhouses on the desk pose exactly that choice.
-
-Al Furjan: 3-bedroom plus maid's room, upgraded, ready to move, with an enlarged closed kitchen. AED 3.2M.
-
-Athlon by Aldar, Dubailand: 3-bedroom on a 2,000 sq ft plot, larger than most in the community. AED 3.05M, which is AED 167,000 under what the owner paid in 2024. Handover 2028, with the balance on Aldar's plan.
-
-The prices are close. What separates them is time: one can be lived in or let from day one, the other asks a buyer to fund a plan and wait, in return for more land and a seller taking a loss.
-
-Agents: for a family buyer at around AED 3M, how often does "ready now" beat the better plot?
-
-Both verified before introduction. Ask the desk: link in the first comment.
-First comment (add once live, remove the link preview): https://dealdeed.ae/desk?utm_source=linkedin&utm_medium=social&utm_campaign=wk2026-11-30
-
-#DealDeed #DubaiRealEstate #Townhouses
-
 ### Mon 30 Nov 2026, 09:00 UAE — Buyer briefs: two cash buyers who want evidence, not a sticker discount (card: cards/2026-11-30-buyer-briefs-distress.png)
 Two cash buyers on the desk will not pay for a sticker discount. They want evidence.
 
@@ -84,6 +68,26 @@ Photos and brochures for both: link in the first comment.
 First comment (add once live, remove the link preview): https://dealdeed.ae/desk?utm_source=linkedin&utm_medium=social&utm_campaign=wk2026-11-30
 
 #DealDeed #DubaiRealEstate #LuxuryProperty
+
+### Wed 2 Dec 2026, 09:00 UAE — Launch radar: Abu Dhabi villa releases from AED 7m, 40–75% due at handover (card: cards/2026-12-02-abu-dhabi-handover-share.png)
+Five Abu Dhabi villa launches above AED 7m. The share of the price due at handover runs from 40% to 75%.
+
+Wadeem Gardens, Hudayriyat (Modon): 4-bed villas from AED 8.7m, 25/75, handover Q2 2031.
+Hudayriyat Golf Estates (Modon): 4-bed golf homes from AED 7.4m, 40/60, Q3 2030.
+Yas Riva Reserve (Aldar): 4-bed villas from AED 7.9m, 50/50, Q3 2030.
+Talay at Marsa Al Saadiyat (Aldar): 4-bed villas from AED 13.5m, 50/50.
+The Orchard at Sobha City: 4-bed villas from AED 9.1m, 20/40/40, December 2029.
+
+The starting price makes the headline. The plan sets the real commitment: a back-loaded plan ties up less capital during construction, but leaves a larger sum to fund or mortgage when the keys arrive.
+
+These are developers' launch figures and they move as homes are allocated.
+
+Investors: at this level, which do you weigh first, the entry price or the handover balance?
+
+Every release, with plans and handover dates: link in the first comment.
+First comment (add once live, remove the link preview): https://dealdeed.ae/launches?utm_source=linkedin&utm_medium=social&utm_campaign=wk2026-11-30
+
+#AbuDhabiRealEstate #DealDeed #OffPlan
 
 ## Posted / scheduled log
 | Date | Post | Status |
@@ -137,3 +141,5 @@ First comment (add once live, remove the link preview): https://dealdeed.ae/desk
 | Sat 28 Nov 05:00 UK (09:00 UAE) | Seller guide: missed an off-plan payment — PDF carousel | Posted per schedule (not re-checked in LinkedIn; page hold 26–28 Nov) |
 | 28 Nov ~18:00 UTC | RESUME: Phil said "lets start it again from tommorow". Sun 29 (Al Furjan vs Athlon), Mon 30 (buyer briefs R-004/R-002) and Tue 1 Dec (Burj Khalifa vs DAMAC Hills) written and carded from dealdeed.ae/desk of 28 Nov | NOT scheduled: Chrome unresponsive on both browsers (fddc85a8, 78b31cb7). Phil told in session |
 | 28 Nov ~19:30 UTC | Sun 29 (Al Furjan vs Athlon), Mon 30 (two cash buyer briefs) and Tue 1 Dec (Burj Khalifa vs DAMAC Hills) scheduled with cards; site re-checked 28 Nov, figures unchanged. Fri 27 / Sat 28 carousels confirmed live in admin | Scheduled (deviceId fddc85a8, "Browser 1"); queue confirmed: Sun 29, Mon 30, Tue 1 Dec, one per day, all 5:00 AM. Page still shows LinkedIn "removed" banner, 0 followers; Fri 27 post 3 impressions |
+| Sun 29 Nov 05:00 UK (09:00 UAE) | Opportunity: Al Furjan vs Athlon, ready now or a bigger plot in 2028 + card | Posted (confirmed live in LinkedIn 29 Nov). First-comment desk link added 29 Nov ~13:45 UTC as DealDeed, link preview removed |
+| Wed 2 Dec 05:00 UK (09:00 UAE) | Launch radar: Abu Dhabi villa releases from AED 7m, 40–75% due at handover (Wadeem, Hudayriyat Golf, Yas Riva Reserve, Talay, Orchard; dealdeed.ae/launches checked 23 Nov) + card | Scheduled 29 Nov ~13:40 UTC (deviceId fddc85a8, "Browser 2"), card first; "Post scheduled" toast seen; queue confirmed: Mon 30, Tue 1 Dec, Wed 2 Dec, one per day, all 5:00 AM, all with cards. Page banner and 0 followers unchanged. Windsor pull not run |
