@@ -101,6 +101,8 @@ Not in the first ten days, and not without legal advice. Termination is sometime
 
 For context, a Gulf News legal column published in 2024 describes the general position under Article 877 of the UAE Civil Transactions Law: where a contractor performs defectively or contrary to the agreement, the owner may require it to put matters right within a reasonable time and, if it fails, may ask the court to cancel the contract or to authorise completion by another contractor at the first contractor's expense. How that applies to your contract is a question for a UAE-qualified lawyer.
 
+Dubai now limits contractors to work within their classification and capacity: see [what Dubai's contractor law means for villa owners](/insights/dubai-contractor-law-7-2025-villa-owners/).
+
 ## How do I change contractor on a Dubai villa?
 
 Dubai Municipality's Administrative Resolution No. 10 of 2019 sets out the procedures for replacing an engineering consultant or a contractor on applications made to the municipality. In summary, as the English translation on the Dubai Legislation Portal describes it (the Arabic text prevails):

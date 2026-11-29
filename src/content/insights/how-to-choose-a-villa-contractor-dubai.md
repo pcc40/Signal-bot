@@ -2,7 +2,7 @@
 title: "How to choose a villa contractor in Dubai: 12 questions"
 description: "Twelve questions to ask before appointing a villa contractor in Dubai: licence checks, comparing bids like-for-like, key staff, references and red flags."
 date: 2026-10-27
-updated: 2026-11-01
+updated: 2026-11-29
 category: "Choosing a team"
 keypoints:
   - "Check every bidder's registration yourself on the Dubai BPS app or Build in Dubai before you compare prices."
@@ -56,6 +56,8 @@ If you are considering a single firm to design and build the villa instead, the 
 ### 1. Are you registered for this type of work, with this authority?
 
 Do not take a logo on a website as proof. Dubai Municipality's relaunched BPS app includes a search for consultants and contractors registered in Dubai, and lets owners look at information such as a firm's current status and the type and number of projects it is handling. The Build in Dubai platform is the wider gateway for the permit process. Check the trade licence, its expiry date and its licensed activities: Dubai Economy and Tourism's online licence information service shows a mainland firm's licence status, expiry date, legal type and activities when you search by name or licence number (Khaleej Times). Then confirm the firm can work under the authority your plot falls within: Dubai Municipality, Trakhees or the Dubai Development Authority, depending on where your plot sits.
+
+Since 2026 there is a law behind the question: our guide to [Dubai's contractor law, Law No. 7 of 2025](/insights/dubai-contractor-law-7-2025-villa-owners/) explains the register, classification and subcontracting rules.
 
 ### 2. How many villas like ours are you building right now?
 
