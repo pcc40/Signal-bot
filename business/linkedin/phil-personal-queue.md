@@ -773,27 +773,27 @@ The full guide: link in the first comment 👇
 
 (Earlier versions: 28 Nov ~22:40 first pass "Painting a Dubai villa no longer needs a maintenance permit: Dubai Municipality said so in 2023…"; second pass adds the money line "you can end up paying twice" (backed by the page's half-way-house section), "pass inspection", 160 words. 22 Nov LinkedIn text "Does your villa need a refresh, a refit or a full renovation? The house usually decides, not the brief."; 26 Nov file rewrite "AED 120 per sq ft, or AED 450 and up?…". Why changed (Phil, 28 Nov: "today did terrible compared to Friday"): 28 Nov Owers House (cost-warning hook, no authority) 207 impr. at ~12h vs 27 Nov DM post 52,010. So the lead is now a named authority + its 2023 rule, then a developer rule (Emaar Arabian Ranches NOC), then "you may be wrong / budgets run away", builder bullets, technical either/or for contractors and MEP engineers, #DubaiMunicipality as lead tag. 144 words; page 200, every fact on the page.)
 
-### 30 Nov — changing a villa's exterior (REWRITTEN 27 Nov nightly review to the 27 Nov DM pattern; LinkedIn NOT edited, still holds the 23 Nov text)
-Emaar's guidance for Arabian Ranches says external changes that alter a villa's look are not permitted. A finished design that ignores the guidelines usually comes back, and the redesign costs time and fees.
+### 30 Nov — changing a villa's exterior (REWRITTEN AGAIN 29 Nov ~22:15 UAE at Phil's request, to match the 27 Nov DM post line by line; LinkedIn NOT edited from here (no browser): Phil to paste it, still holds the 23 Nov text)
+Emaar's rules say external changes that alter an Arabian Ranches villa's look are not permitted. A façade designed before anyone asks usually comes back, and the owner pays for the redesign.
 
-Nakheel allows changes that don't affect the external façade and structure. Repainting no longer needs a Dubai Municipality maintenance permit, but community colour rules still apply.
+Emaar says the same for Emirates Living. Nakheel allows changes only where they don't affect the external façade and structure.
 
-For 21 years I was the builder. Exterior approvals are won or lost before the drawings are finished. Before anyone draws:
+For 21 years I was the builder, on houses where planners and neighbours cared about every elevation. Why it happens:
 
-• Ask the community, in writing
-• Repair before you change
-• Test the design against the guidelines
-• A sample panel on the real wall
+• The architect draws before anyone asks
+• Renderings, not samples
+• A repair grows on the scaffold
+• Nothing in writing
 
-Once the scaffold is up, a repair can quietly become a change. That needs its own approval.
+The fix is before design: ask the community, in writing, what's possible for your villa. Separate repair from change. Test a sample panel on the actual wall.
 
-Architects and contractors: which is harder to get through a community, new openings or new cladding?
+Architects and contractors: what comes back from a community more often, new openings or new cladding?
 
 What each developer allows: link in the first comment 👇
 
-#Emaar #Nakheel #DubaiVillas #VillaRenovation #DubaiRealEstate
+#Emaar #Nakheel #ArabianRanches #DubaiVillas #VillaRenovation
 
-(Old LinkedIn text, 23 Nov, first line: "Planning a new façade for your Dubai villa? Check whether you're allowed to change it at all." Closing question "Architects and owners: which is harder to get approved, a new façade or a garden structure?". Same link and label.)
+(Why changed again: the 27 Nov draft repeated the Dubai Municipality painting rule that led the 29 Nov post. This version mirrors the 27 Nov DM post: rule from a named body in line 1, the owner's money in line 2, the source in one line, "For 21 years I was the builder" + four 3–6 word "why it happens" bullets that name a habit (the DM post's "caution costs the designer nothing" drew the most replies), one-line fix, technical either/or for named professions, developer as lead tag. ~140 words; page 200, every claim on the page. 27 Nov file version first line: "Emaar's guidance for Arabian Ranches says external changes that alter a villa's look are not permitted…". Old LinkedIn text, 23 Nov: "Planning a new façade for your Dubai villa? Check whether you're allowed to change it at all.")
 
 ### 1 Dec — Springs, Meadows and Lakes (REWRITTEN 29 Nov nightly review to the 27 Nov DM pattern; LinkedIn NOT edited, still holds the 24 Nov text)
 Emaar requires a home modification NOC before any alteration in The Springs, The Meadows and The Lakes. Price your house from the one next door, and you may be pricing the wrong job.
