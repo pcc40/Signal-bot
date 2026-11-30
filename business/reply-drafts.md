@@ -230,3 +230,20 @@ You are welcome to send a short company profile with your trade licence, insuran
 
 Kind regards,
 
+---
+
+## 16. Website lead — Saad Abu Zahra (downloaded the Villa Owner's Pre-Construction Checklist, Sat 28 Nov)
+To: saad.abuzahra@gmail.com (NEW email, not a reply; from philip@). Subject: Your villa checklist
+Note: first website lead. He ticked yes to monthly notes. Keep it personal and short; one question, no selling.
+Status: pending
+
+Dear Saad,
+
+Thank you for downloading our pre-construction checklist. I hope it is useful.
+
+If you are planning a build or a renovation, I would be glad to hear where you are with it: whether you have a plot, a design or a contractor's quote yet. Even a short reply helps me point you to the parts of the checklist that matter most at your stage.
+
+If it would help, I am happy to have a 20-minute call, with no obligation.
+
+Kind regards,
+
