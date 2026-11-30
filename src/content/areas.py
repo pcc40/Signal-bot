@@ -444,29 +444,70 @@ AREAS = [
   "name": "Palm Jebel Ali and Jebel Ali Village",
   "city": "Dubai",
   "developer": "Nakheel",
-  "tag": "New waterfront villas and plot builds",
-  "title": "Palm Jebel Ali Villa Project Management | Eastbridge",
-  "description": "Building on a Jebel Ali Village plot or customising a Palm Jebel Ali villa? Independent client-side project management, plot review and handover.",
+  "tag": "New developer villas: handover and upgrades",
+  "title": "Palm Jebel Ali Villa Handover & Upgrades | Eastbridge",
+  "description": "Taking over a Palm Jebel Ali or Jebel Ali Village villa? What phased handover means, what to check, and how to plan upgrades with Nakheel's approval.",
   "h1": "Palm Jebel Ali and Jebel Ali Village",
-  "lede": "Two Nakheel communities at very different stages: a new island of waterfront villas, and an established village of private plots.",
+  "lede": "Two Nakheel communities being handed over now: a new island of large beachfront villas, and a rebuilt hillside village of family homes.",
   "image": "the-lookout-02",
-  "body": """<h2>Palm Jebel Ali</h2>
-<p>Palm Jebel Ali has returned as one of Dubai's largest waterfront villa launches. Most buyers are purchasing developer villas off-plan. Nakheel says it awarded AED 5 billion of construction contracts in 2024 for 723 Beach and Coral Collection villas across Fronds K to P, with further contracts for villas on Fronds A to F, and that the island will open in phases rather than on a single handover date, with the first homes due by the end of 2026.</p>
-<p>Phased opening matters to an owner. Your villa may be ready before the roads, utilities, landscaping and neighbouring plots around it, and early owners can find themselves living beside active construction for some time. Where we help is around the purchase: preparing for handover and the defects period as one stage of a wider appointment, customisation and upgrade projects once owners take possession, and advice on any plot-based opportunities. Before you commission upgrades, read the sale and purchase agreement and community rules on alterations; Nakheel's NOC process applies here as it does on its other communities.</p>
-<h2>Jebel Ali Village</h2>
-<p>Jebel Ali Village offers plots for private villas in an established, family-oriented community. Here the work is classic plot-to-keys: brief, budget, design within the community guidelines, approvals through your consultant and a build managed carefully from your side.</p>
+  "body": """<p>This page sets out what is particular to Palm Jebel Ali and Jebel Ali Village. It is one example of where we work, not a limit: we cover every community in Dubai and Abu Dhabi.</p>
+<h2>What makes these two communities different</h2>
+<p>Almost every villa here is new and built by the developer. That changes the owner's job. On an older community the questions are about condition and renovation. Here they are about what you are handed, what surrounds it while the rest is finished, and what you may change afterwards.</p>
+<p>Palm Jebel Ali is very large. When Nakheel released the first villas in September 2023, Khaleej Times reported the island at 13.4 sq km, about twice the size of Palm Jumeirah, with seven islands and 16 fronds planned (<a href="https://www.khaleejtimes.com/business/property/dubai-first-villas-for-sale-announced-on-new-palm-jebel-ali-island" rel="noopener">Khaleej Times, 2023</a>). Jebel Ali Village is an inland, 80-hectare gated community that Nakheel launched in November 2021 on the site of the original village (<a href="https://www.mediaoffice.ae/en/news/2021/november/02-11/nakheel-reimagines-jebel-ali-village" rel="noopener">Dubai Media Office, 2021</a>).</p>
+<h2>Typical villa stock</h2>
+<ul>
+<li><strong>Palm Jebel Ali, Beach Collection.</strong> Five- and six-bedroom beachfront villas of roughly 7,500 to 8,500 sq ft.</li>
+<li><strong>Palm Jebel Ali, Coral Collection.</strong> Six- and seven-bedroom villas of roughly 11,500 to 12,500 sq ft. Nakheel's August 2026 release of 44 villas on Frond F offered ten architectural designs across the two collections (<a href="https://www.nakheel.com/en/media-centre/press-releases/news-detail/2026/08/20/nakheel-unveils-limited-collection-of-44-beachfront-villas-on-palm-jebel-ali-s-frond-f" rel="noopener">Nakheel, August 2026</a>).</li>
+<li><strong>Jebel Ali Village.</strong> Four- and five-bedroom villas and townhouses. The National reported average villa plots of 641 sq m for four bedrooms and 706 sq m for five, and townhouses of 268 to 315 sq m (<a href="https://thenationalnews.com/business/property/2026/08/17/nakheel-starts-handover-of-892-homes-at-redeveloped-jebel-ali-village" rel="noopener">The National, August 2026</a>).</li>
+</ul>
+<p>These are large houses with a lot of glass, long spans and pools close to the sea. On houses like that, the expensive problems are rarely in the finishes you can see. They are in waterproofing, drainage falls, glazing seals, air conditioning and pool plant.</p>
+<h2>A phased opening, not one handover date</h2>
+<p>In June 2026 Nakheel said the first homes would be handed over by the end of the year, and that Palm Jebel Ali "will not open on a single handover date, with the island set to come to life in phases" (<a href="https://www.nakheel.com/media-centre/press-release/news-detail/2026/06/16/dubai-s-palm-jebel-ali-villas-head-for-first-handovers-this-year" rel="noopener">Nakheel, June 2026</a>). In August it said a phased handover of the first villas would begin in late 2026 and continue through 2027, with villa construction under way on all 12 residential fronds: 728 villas on Fronds K to P in finishing, and 544 on Fronds A to F at structure and services stage.</p>
+<p>For an owner that has practical consequences:</p>
+<ul>
+<li><strong>Your villa may be ready before its surroundings.</strong> Roads, landscaping, utilities and neighbouring villas can still be under construction, so expect site traffic, dust and restricted access for a period.</li>
+<li><strong>Your date is your own.</strong> The date that binds is the one in your sale and purchase agreement and Nakheel's notices to you, not a headline.</li>
+<li><strong>Upgrades need access.</strong> If you plan work after handover, ask early how contractors reach your frond while the island is still a construction site.</li>
+</ul>
+<p>At Jebel Ali Village, Nakheel began handing over 892 homes in August 2026 (<a href="https://www.nakheel.com/media-centre/press-release/news-detail/2026/08/17/nakheel-begins-handover-of-892-homes-at-jebel-ali-village" rel="noopener">Nakheel, August 2026</a>). The same advice applies on a smaller scale.</p>
+<h2>What to check at handover</h2>
+<p>From the builder's side, handover is the day the contractor wants a signature and the owner wants to move in. That is exactly when defects get waved through. Before you sign:</p>
+<ol>
+<li>Check the villa against your sale and purchase agreement and its specification, room by room.</li>
+<li>Test under load: run every air conditioning unit, fill every bath, flood-test terraces and showers, run the pool plant.</li>
+<li>Look hardest at the coast-facing side: glazing seals, external metalwork, balcony drainage and anything that will meet salt air.</li>
+<li>Collect the documents: warranties, as-built drawings, operating manuals and test certificates.</li>
+<li>Record every defect in writing with dated photographs, and report it inside the defects period your contract sets.</li>
+</ol>
+<p>Our guide to <a href="/insights/snagging-developer-villa-handover/">snagging a developer villa before you accept it</a> and the free <a href="/guides/villa-snagging-checklist/">snagging checklist</a> set this out in full. The <a href="/insights/defects-liability-period-uae/">defects liability period</a> guide explains what to test in the first year.</p>
+<h2>Upgrading a new villa: order matters</h2>
+<p>Many owners plan changes before they move in: a different kitchen, a pool enclosure, a pergola, smart home systems, landscaping. Three points decide whether that goes well.</p>
+<ul>
+<li><strong>Finish the defects first, or record them.</strong> If your contractor alters something before a defect is logged, the developer may say the fault is yours. Get the defects list agreed in writing before work starts, and read what your agreement says about alterations during the defects period.</li>
+<li><strong>Approval comes before work.</strong> Nakheel reviews alterations against its guidelines before any authority permit. Our guide to the <a href="/insights/nakheel-noc-villa-renovation/">Nakheel NOC</a> explains the route.</li>
+<li><strong>Price it properly.</strong> Our <a href="/tools/villa-build-cost-calculator/">build and renovation cost calculator</a> gives a first range for upgrade work, which you can then test against quotes.</li>
+</ul>
+<h2>Plots and custom builds</h2>
+<p>Nakheel's releases for both communities describe finished villas and townhouses, not land for owners to build on. Plots on the fronds are sometimes advertised on the resale market. If you are offered one, confirm with Nakheel in writing what may be built, by when and under which guidelines before you pay a deposit; our <a href="/services/plot-due-diligence/">plot review</a> covers those checks.</p>
 <h2>Approvals</h2>
-<p>Both are Nakheel communities. Work is reviewed against Nakheel's guidelines first, then permitted by the relevant authority depending on your plot. Your consultant or licensed contractor prepares the submissions; we track them and keep the programme realistic.</p>
+<p>Both are Nakheel communities. Work is reviewed against Nakheel's guidelines first, then permitted by the relevant authority for your plot; our guide to <a href="/insights/which-dubai-authority-covers-my-villa/">which Dubai authority covers your villa</a> explains how to confirm it. Your registered consultant or licensed contractor prepares the submissions. We track them and keep the programme realistic.</p>
 <h2>How we help</h2>
-<p>For new villas, <a href="/services/snagging-and-handover/">handover and the defects period</a> are one stage of our wider service, usually alongside customisation or upgrade work, so that what you receive matches what you paid for. For plot builds, we represent you from the first budget to the end of the defects period.</p>""",
+<p>We are on the owner's side only. For new villas, <a href="/services/snagging-and-handover/">handover and the defects period</a> are one stage of our wider service, usually alongside customisation or upgrade work: we check what you receive against what you paid for, agree the defects list, then help you scope, price and manage the upgrades with the right approvals in place. You appoint the consultant and contractor; we represent you alongside them.</p>""",
   "faqs": [
+   ("When will Palm Jebel Ali villas be handed over?", "Nakheel said in June 2026 that the island will open in phases rather than on one date, with the first homes due by the end of 2026, and in August 2026 that the phased handover would continue through 2027. Your own date is the one in your sale and purchase agreement and Nakheel's notices."),
    ("Can you help with handover of my new Palm Jebel Ali villa?", "Yes, as one stage of a wider appointment, for example where we also represent you through customisation or upgrade work. That covers checking the villa against the contract and specification, commissioning and documents, and following defects through the defects period. We do not offer stand-alone snag reports or a snagging-only fee. For a first pass on a developer villa, our free <a href=\"/guides/villa-snagging-checklist/\">snagging checklist</a> will help."),
-   ("When will Palm Jebel Ali villas be handed over?", "Nakheel said in June 2026 that the island will open in phases rather than on one date, with the first residential handovers due by the end of 2026. Your own date is the one in your sale and purchase agreement and Nakheel's notices."),
-   ("Can I build my own villa in Jebel Ali Village?", "Yes, on available plots, subject to Nakheel's guidelines and the authority permit."),
+   ("Can I change my Palm Jebel Ali villa after handover?", "Usually, with approval. Nakheel reviews alterations against its community guidelines, and structural or services changes also need a permit from the relevant authority through a registered consultant. Read your sale and purchase agreement first: it may restrict alterations, and changes made before defects are recorded can weaken a later defects claim."),
+   ("How big are Palm Jebel Ali villas?", "Nakheel's August 2026 release describes Beach Collection villas with five or six bedrooms at roughly 7,500 to 8,500 sq ft, and Coral Collection villas with six or seven bedrooms at roughly 11,500 to 12,500 sq ft."),
+   ("What is being handed over at Jebel Ali Village?", "Nakheel began handing over 892 homes in August 2026. The National reported them as four- and five-bedroom villas and townhouses in an 80-hectare community, built on the site of the original village, whose 290 homes were demolished in 2022."),
+   ("Can I build my own villa on Palm Jebel Ali or in Jebel Ali Village?", "Nakheel's published releases describe developer-built homes, not plots for owners to build on. If you are offered a plot on the resale market, confirm with Nakheel in writing what may be built and by when before you commit."),
   ],
   "sources": [
    ("Nakheel: Palm Jebel Ali villas head for first handovers this year (16 June 2026)", "https://www.nakheel.com/media-centre/press-release/news-detail/2026/06/16/dubai-s-palm-jebel-ali-villas-head-for-first-handovers-this-year"),
-   ("Nakheel: customer FAQs (NOCs and contractor requirements)", "https://www.nakheel.com/en/contact-us"),
+   ("Nakheel: limited collection of 44 beachfront villas on Palm Jebel Ali's Frond F (20 August 2026)", "https://www.nakheel.com/en/media-centre/press-releases/news-detail/2026/08/20/nakheel-unveils-limited-collection-of-44-beachfront-villas-on-palm-jebel-ali-s-frond-f"),
+   ("Nakheel: handover of 892 homes begins at Jebel Ali Village (17 August 2026)", "https://www.nakheel.com/media-centre/press-release/news-detail/2026/08/17/nakheel-begins-handover-of-892-homes-at-jebel-ali-village"),
+   ("The National: Nakheel starts handover of 892 homes at redeveloped Jebel Ali Village (17 August 2026)", "https://thenationalnews.com/business/property/2026/08/17/nakheel-starts-handover-of-892-homes-at-redeveloped-jebel-ali-village"),
+   ("Khaleej Times: first villas for sale announced on new Palm Jebel Ali island (18 September 2023)", "https://www.khaleejtimes.com/business/property/dubai-first-villas-for-sale-announced-on-new-palm-jebel-ali-island"),
+   ("Dubai Media Office: Nakheel reimagines Jebel Ali Village (2 November 2021)", "https://www.mediaoffice.ae/en/news/2021/november/02-11/nakheel-reimagines-jebel-ali-village"),
   ],
   "services": ["snagging-and-handover", "plot-due-diligence", "villa-construction-project-management"],
  },
